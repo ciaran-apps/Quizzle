@@ -27,26 +27,33 @@ const API_KEY = process.env.GEMINI_API_KEY;
 const TIMEZONE = "Europe/London";   // when "today" flips over
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 
+// Who the questions are for. Music and pop culture are tuned to her taste.
+const PLAYER = "a woman in her late 30s from the UK who grew up in the 1990s and loved 90s pop and boybands";
+
 const QUIZZES = {
   general: {
     label: "General Knowledge",
     count: 5,
     brief: "General knowledge: geography, science, nature, history, food and drink, language and words, the human body, space, landmarks, inventions, sport.",
+    pitch: "Pitch them at a typical UK pub quiz: challenging but fair, the kind of question where most people think \"I should know this\". Roughly 30% easy, 50% medium, 20% hard. Skip the most famous \"everyone knows it\" facts (capital of France, who painted the Mona Lisa), but don't hunt for little-known facts either.",
   },
   pop: {
     label: "Pop Culture",
     count: 5,
-    brief: "Pop culture from the 1970s to today: films, TV (especially British TV), video games, toys and crazes, adverts, catchphrases, famous characters, viral moments, and celebrities' careers and achievements.",
+    brief: `Pop culture she'd remember and enjoy. Mostly the 1990s and 2000s (about 75%): teen and Saturday-morning TV (Live & Kicking, SMTV Live, CD:UK, Byker Grove, Grange Hill), Friends, Sabrina, Dawson's Creek, Buffy, Neighbours, Home and Away, rom-coms and teen films, 90s Disney, Spice World, Big Brother, Popstars, Pop Idol, The X Factor, teen magazines (Smash Hits, Just Seventeen, Bliss, Sugar), toys and crazes (Tamagotchi, Furby, Polly Pocket), fashion and beauty trends, adverts and catchphrases. The rest from the 2010s to today. Celebrities only for their careers and work.`,
+    pitch: "Pitch them so she gets most right but has to think: roughly 25% easy, 55% medium, 20% hard. Skip the obvious (\"Which coffee shop do the Friends meet in?\") but no deep cuts only a superfan would know.",
   },
   music: {
     label: "Music Trivia",
     count: 5,
-    brief: "Music from the 1960s to today: artists, bands, albums, song titles, UK chart history, Christmas number ones, festivals, Eurovision, instruments, music videos, band line-ups.",
+    brief: `Pop music she'd love. About 60% 1990s pop: boybands (Take That, Boyzone, Westlife, East 17, Backstreet Boys, *NSYNC, 911, Five, Another Level, A1, Boyz II Men, New Kids revivals), girl groups (Spice Girls, All Saints, Eternal, B*Witched, Cleopatra, TLC, Destiny's Child), pop acts (Steps, S Club 7, Billie Piper, Britney, Aqua, Robbie Williams solo), UK charts and Christmas number ones, Top of the Pops, the Brits, Smash Hits Poll Winners Party, music videos and dance routines, band members and nicknames, splits, solo careers and reunions. About 30% 2000s pop (Pop Idol, Popstars, Hear'Say, Liberty X, Girls Aloud, Sugababes, Atomic Kitten, Busted, McFly, Blue, Westlife's later years, Justin Timberlake, Christina Aguilera, early X Factor acts). About 10% 2010s to today pop (One Direction, Little Mix, Take That's comeback, 90s reunion tours). Avoid 1980s synth-pop and new wave, rock, metal, indie and Britpop lad bands, and anything before 1990.`,
+    pitch: "Pitch them so a real 90s pop fan gets most right but has to think: roughly 25% easy, 55% medium, 20% hard. Good questions are about who sang what, band members, album and song titles, chart moments, videos, TV appearances, solo careers and reunions. Skip the very obvious (\"Who sang Wannabe?\") and never ask about B-sides, songwriters, producers, exact chart weeks or minor chart positions.",
   },
   mix: {
     label: "Daily Mix",
     count: 10,
-    brief: "A roughly even mix of general knowledge, pop culture and music trivia.",
+    brief: "Half general knowledge, half pop culture and pop music she'd enjoy, mostly from the 1990s and 2000s (boybands, girl groups, teen TV, films, charts).",
+    pitch: "Pitch them so she gets most right but has to think: roughly 25% easy, 55% medium, 20% hard. No deep cuts only a superfan would know.",
   },
 };
 
@@ -108,15 +115,16 @@ async function buildQuiz(key, cfg, date, sameDay = []) {
 /* ---------- AI calls ---------- */
 
 async function draftQuestions(cfg, n, avoid, date) {
-  const prompt = `Write ${n} multiple-choice questions for the "${cfg.label}" quiz on ${date} in Quizzle, a daily quiz app for a UK audience.
+  const prompt = `Write ${n} multiple-choice questions for the "${cfg.label}" quiz on ${date} in Quizzle, a daily quiz app. The player is ${PLAYER}.
 
 Topic: ${cfg.brief}
 
 Rules:
 - Every fact must be well established and easy to verify. Nothing from the last 12 months. If you are not certain of a fact, choose a different one.
 - Exactly 4 options. Put the CORRECT answer FIRST, then 3 plausible wrong answers of the same kind. Only one option may be correct.
-- Pitch them at a typical 40-year-old in the UK at a pub quiz with friends: challenging but fair, the kind of question where most people think "I should know this". Roughly 30% easy, 50% medium, 20% hard. Lean towards things a 40-year-old would know or remember (for pop culture and music, especially the 1980s to 2010s). Skip the most famous "everyone knows it" facts (capital of France, who painted the Mona Lisa), but don't hunt for little-known facts either.
-- Make the wrong answers tempting: the kind of thing a well-informed person might pick (e.g. the Severn for "longest river entirely in England").
+- ${cfg.pitch}
+- Make the wrong answers tempting: the kind of thing a well-informed person might pick (e.g. Boyzone when the answer is Westlife).
+- Keep it fun: questions she'd enjoy remembering, with a nostalgic "oh I know this!" feel.
 - Never obscure trivia only a specialist could know, and never ambiguous.
 - Questions under 130 characters, options under 40 characters.
 - "why": one short, fun sentence explaining the answer (under 120 characters).
