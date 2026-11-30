@@ -1,0 +1,263 @@
+{
+ "date": "2026-12-01",
+ "quizzes": {
+  "general": [
+   {
+    "q": "Which is the largest island in the Mediterranean Sea by total surface area?",
+    "a": [
+     "Sicily",
+     "Sardinia",
+     "Cyprus",
+     "Crete"
+    ],
+    "why": "Sicily covers over 25,000 square kilometres, making it slightly larger than neighbouring Sardinia."
+   },
+   {
+    "q": "Which Scottish engineer demonstrated the world's first working television system in London in 1926?",
+    "a": [
+     "John Logie Baird",
+     "Alexander Graham Bell",
+     "Guglielmo Marconi",
+     "James Watt"
+    ],
+    "why": "Baird made his historic TV demonstration in Soho, using equipment held together with glue and wax!"
+   },
+   {
+    "q": "Which classic Italian dessert's name translates literally into English as 'pick me up'?",
+    "a": [
+     "Tiramisu",
+     "Panna cotta",
+     "Zabaglione",
+     "Cannoli"
+    ],
+    "why": "The name tiramisu comes from the Italian 'tirami sù', referring to its caffeine and sugar boost!"
+   },
+   {
+    "q": "Which word was introduced to the English language by Czech writer Karel Čapek in his 1920 play R.U.R.?",
+    "a": [
+     "Robot",
+     "Zombie",
+     "Cyborg",
+     "Android"
+    ],
+    "why": "'Robot' stems from the Czech word 'robota', which translates to forced labour or drudgery."
+   },
+   {
+    "q": "Which star, located in the constellation Canis Major, is the brightest in Earth's night sky?",
+    "a": [
+     "Sirius",
+     "Betelgeuse",
+     "Rigel",
+     "Polaris"
+    ],
+    "why": "Also known as the Dog Star, Sirius shines nearly twice as brightly as any other star in the night sky."
+   }
+  ],
+  "pop": [
+   {
+    "q": "On the sitcom Friends, what is the name of Joey Tribbiani's character on the soap opera Days of Our Lives?",
+    "a": [
+     "Dr Drake Ramoray",
+     "Dr Doug Ross",
+     "Dr Michael Mancini",
+     "Dr Richard Burke"
+    ],
+    "why": "Joey played neurosurgeon Dr Drake Ramoray on Days of Our Lives before being killed off down an elevator shaft."
+   },
+   {
+    "q": "On the Saturday morning TV show SMTV Live, which popular recurring sketch parodied the US sitcom Friends?",
+    "a": [
+     "Chums",
+     "Wonky Donkey",
+     "The Beautiful Corrs",
+     "Fartwell"
+    ],
+    "why": "Chums was a weekly Friends parody starring Ant, Dec, and Cat Deeley set in a purple apartment."
+   },
+   {
+    "q": "In the 1997 movie Spice World, which actor plays the Spice Girls' stressed-out band manager, Clifford?",
+    "a": [
+     "Richard E. Grant",
+     "Alan Cumming",
+     "Meat Loaf",
+     "Roger Moore"
+    ],
+    "why": "Richard E. Grant played Clifford, while Meat Loaf played Dennis the bus driver and Roger Moore played The Chief."
+   },
+   {
+    "q": "In the 1990s comedy series Sabrina the Teenage Witch, what is the name of Sabrina's talking black cat?",
+    "a": [
+     "Salem",
+     "Binx",
+     "Ambrose",
+     "Gobbolino"
+    ],
+    "why": "Salem Saberhagen was a 500-year-old witch sentenced to live 100 years as a cat for trying to take over the world."
+   },
+   {
+    "q": "Which boyband was formed on the 2002 UK reality show Popstars: The Rivals, finishing as runners-up to Girls Aloud?",
+    "a": [
+     "One True Voice",
+     "Hear'Say",
+     "Liberty X",
+     "5ive"
+    ],
+    "why": "One True Voice formed alongside Girls Aloud on Popstars: The Rivals, competing for the 2002 Christmas Number One."
+   }
+  ],
+  "music": [
+   {
+    "q": "Which Take That member was notably absent from the 1996 press conference where the group announced their initial split?",
+    "a": [
+     "Robbie Williams",
+     "Gary Barlow",
+     "Jason Orange",
+     "Howard Donald"
+    ],
+    "why": "Robbie had already left the band in 1995, leaving the other four to announce the group's end."
+   },
+   {
+    "q": "Which Spice Girl's debut solo single was a cover of 'What I Am' recorded with the band Tin Tin Out?",
+    "a": [
+     "Emma Bunton",
+     "Geri Halliwell",
+     "Mel C",
+     "Victoria Beckham"
+    ],
+    "why": "Emma teamed up with Tin Tin Out in 1999 for this cover of the Edie Brickell & New Bohemians hit."
+   },
+   {
+    "q": "Which two members of the pop group Steps famously departed the band on Boxing Day 2001, leading to their first split?",
+    "a": [
+     "H and Claire",
+     "Faye and Lisa",
+     "Lee and Claire",
+     "H and Lee"
+    ],
+    "why": "The duo announced their resignation just before the final show of the group's 'Gold' greatest hits tour."
+   },
+   {
+    "q": "Who replaced Kym Marsh in the pop group Hear'Say in 2002, shortly before the band decided to split?",
+    "a": [
+     "Johnny Shentall",
+     "Kevin Simm",
+     "Danny Foster",
+     "Darius Campbell"
+    ],
+    "why": "Johnny Shentall joined the group after winning an audition process but the band split only months later."
+   },
+   {
+    "q": "In the iconic 'Everybody (Backstreet's Back)' music video, which band member is transformed into a werewolf?",
+    "a": [
+     "Brian Littrell",
+     "AJ McLean",
+     "Nick Carter",
+     "Howie Dorough"
+    ],
+    "why": "Each band member played a different monster in the 1997 video, which was filmed in an aircraft hangar."
+   }
+  ],
+  "mix": [
+   {
+    "q": "In the boyband Blue, which member released the solo hit 'Lay Your Hands' in 2005?",
+    "a": [
+     "Simon Webbe",
+     "Duncan James",
+     "Lee Ryan",
+     "Antony Costa"
+    ],
+    "why": "Simon Webbe released the solo album Sanctuary in 2005 after Blue's first hiatus."
+   },
+   {
+    "q": "In the human body, what is the name of the long bone found in the upper arm?",
+    "a": [
+     "Humerus",
+     "Femur",
+     "Radius",
+     "Ulna"
+    ],
+    "why": "The humerus is the long bone that runs from the shoulder to the elbow."
+   },
+   {
+    "q": "Which 90s girl group was Jenny Frost a member of before she joined Atomic Kitten in 2001?",
+    "a": [
+     "Precious",
+     "Eternal",
+     "Honeyz",
+     "All Saints"
+    ],
+    "why": "Jenny Frost was in Precious, who represented the UK at Eurovision in 1999."
+   },
+   {
+    "q": "Which city serves as the capital of Australia?",
+    "a": [
+     "Canberra",
+     "Sydney",
+     "Melbourne",
+     "Perth"
+    ],
+    "why": "While Sydney is larger, Canberra was chosen as the capital in 1908."
+   },
+   {
+    "q": "In the 1990s US sitcom 'Saved by the Bell', what was the name of the high school?",
+    "a": [
+     "Bayside High",
+     "West Valley",
+     "Ridgemont High",
+     "Northview"
+    ],
+    "why": "The show followed a group of friends and their principal at the fictional Bayside High."
+   },
+   {
+    "q": "Which 1999 hit was the first UK number one single for the Irish boyband Westlife?",
+    "a": [
+     "Swear It Again",
+     "Flying Without Wings",
+     "My Love",
+     "Fool Again"
+    ],
+    "why": "Swear It Again was the first of many number ones for the record-breaking group."
+   },
+   {
+    "q": "How many players are on the court for a single team during a standard netball match?",
+    "a": [
+     "Seven",
+     "Five",
+     "Six",
+     "Eight"
+    ],
+    "why": "A standard netball team has seven positions, including Goal Attack and Centre."
+   },
+   {
+    "q": "In the 1995 cult classic film 'Clueless', which actress played the lead role of Cher?",
+    "a": [
+     "Alicia Silverstone",
+     "Stacey Dash",
+     "Brittany Murphy",
+     "Reese Witherspoon"
+    ],
+    "why": "Alicia Silverstone became a 90s icon playing the wealthy but well-meaning Cher."
+   },
+   {
+    "q": "In their debut 1999 TV series, in which US city did S Club 7 live while seeking fame?",
+    "a": [
+     "Miami",
+     "Los Angeles",
+     "New York",
+     "Orlando"
+    ],
+    "why": "Miami 7 was the first of several TV series starring the pop group as themselves."
+   },
+   {
+    "q": "Which US boyband released the 1999 hit single 'I Want It That Way'?",
+    "a": [
+     "Backstreet Boys",
+     "NSYNC",
+     "98 Degrees",
+     "Hanson"
+    ],
+    "why": "This track became one of the best-selling boyband singles of all time."
+   }
+  ]
+ }
+}
