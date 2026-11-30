@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23",
+ "updated": "2026-11-30",
  "clubs": [
   {
    "key": "manutd",
@@ -310,7 +310,7 @@
      "name": "Virgil van Dijk",
      "first": "Virgil",
      "last": "van Dijk",
-     "value": 283,
+     "value": 284,
      "active": true
     },
     {
@@ -326,11 +326,11 @@
      "name": "Alisson Becker",
      "first": "Alisson Ramsés",
      "last": "Becker",
-     "value": 266,
+     "value": 267,
      "active": true
     },
     {
-     "rank": 9,
+     "rank": 10,
      "name": "Robbie Fowler",
      "first": "Robbie",
      "last": "Fowler",
@@ -695,7 +695,7 @@
      "name": "Erling Haaland",
      "first": "Erling",
      "last": "Haaland",
-     "value": 121,
+     "value": 122,
      "active": true
     },
     {
@@ -841,7 +841,7 @@
      "name": "Phil Foden",
      "first": "Phil",
      "last": "Foden",
-     "value": 234,
+     "value": 235,
      "active": true
     }
    ]
