@@ -1,0 +1,263 @@
+{
+ "date": "2026-12-01",
+ "quizzes": {
+  "general": [
+   {
+    "q": "Which European capital city stands on the banks of the River Tagus?",
+    "a": [
+     "Lisbon",
+     "Madrid",
+     "Seville",
+     "Porto"
+    ],
+    "why": "Lisbon sits where the River Tagus meets the Atlantic Ocean."
+   },
+   {
+    "q": "Which spice provides the distinctive flavour and red colour in a traditional Hungarian goulash?",
+    "a": [
+     "Paprika",
+     "Cayenne pepper",
+     "Cumin",
+     "Saffron"
+    ],
+    "why": "Paprika gives goulash its deep red shade and characteristic warmth."
+   },
+   {
+    "q": "Which British monarch was overthrown during the Glorious Revolution of 1688?",
+    "a": [
+     "James II",
+     "Charles II",
+     "James I",
+     "Charles I"
+    ],
+    "why": "James II was deposed in 1688 and replaced by Mary II and William III."
+   },
+   {
+    "q": "Which chemical element has the symbol Fe on the periodic table?",
+    "a": [
+     "Iron",
+     "Fluorine",
+     "Francium",
+     "Fermium"
+    ],
+    "why": "Fe comes from ferrum, the Latin word for iron."
+   },
+   {
+    "q": "What is the anatomical name for the human voice box?",
+    "a": [
+     "Larynx",
+     "Pharynx",
+     "Trachea",
+     "Oesophagus"
+    ],
+    "why": "The larynx sits at the top of the neck and houses the vocal cords."
+   }
+  ],
+  "pop": [
+   {
+    "q": "In the classic BBC sitcom One Foot in the Grave, what is the first name of Victor Meldrew's long-suffering wife?",
+    "a": [
+     "Margaret",
+     "Jean",
+     "Barbara",
+     "Marion"
+    ],
+    "why": "Margaret Meldrew, played by Annette Crosbie, endured Victor's constant rants for six series."
+   },
+   {
+    "q": "In the classic PlayStation video game series Spyro the Dragon, what kind of creature is Spyro's sidekick, Sparx?",
+    "a": [
+     "Dragonfly",
+     "Firefly",
+     "Beetle",
+     "Grasshopper"
+    ],
+    "why": "Sparx acts as Spyro's health meter, changing colour whenever Spyro takes damage."
+   },
+   {
+    "q": "Popularised by the 1992 film Home Alone 2: Lost in New York, what was the name of the handheld voice-recording toy?",
+    "a": [
+     "Talkboy",
+     "Yak Bak",
+     "SoundBite",
+     "VoiceMaster"
+    ],
+    "why": "Originally designed as a non-working movie prop, Tiger Electronics released a real version due to massive demand."
+   },
+   {
+    "q": "In the 1998 Guy Ritchie crime film Lock, Stock and Two Smoking Barrels, what is the nickname of Vinnie Jones's character?",
+    "a": [
+     "Big Chris",
+     "Bullet-Tooth Tony",
+     "Hatchet Harry",
+     "Bacon"
+    ],
+    "why": "Vinnie Jones played the intimidating debt collector Big Chris, alongside his son Little Chris."
+   },
+   {
+    "q": "In the classic British animated series Danger Mouse, what type of animal is Danger Mouse's timid sidekick, Penfold?",
+    "a": [
+     "Hamster",
+     "Mole",
+     "Mouse",
+     "Shrew"
+    ],
+    "why": "Ernest Penfold is a bespectacled hamster voiced by David Jason in the original 1980s series."
+   }
+  ],
+  "music": [
+   {
+    "q": "Which 1994 Blur album won four Brit Awards, including Best British Album, and features the hit single 'Girls & Boys'?",
+    "a": [
+     "Parklife",
+     "Modern Life Is Rubbish",
+     "The Great Escape",
+     "Leisure"
+    ],
+    "why": "Parklife became a defining record of the Britpop era and won four awards at the 1995 Brit Awards."
+   },
+   {
+    "q": "Which duo had the UK Christmas Number 1 single in 2001 with a cover of 'Somethin' Stupid'?",
+    "a": [
+     "Robbie Williams and Nicole Kidman",
+     "Robbie Williams and Kylie Minogue",
+     "Ronan Keating and Lulu",
+     "Gary Barlow and Delta Goodrem"
+    ],
+    "why": "The duet spent three weeks at Number 1 and featured on Robbie Williams's swing album 'Swing When You're Winning'."
+   },
+   {
+    "q": "Which American band's 2000 music video for 'Californication' featured band members as avatars inside a 3D video game?",
+    "a": [
+     "Red Hot Chili Peppers",
+     "Foo Fighters",
+     "Incubus",
+     "Green Day"
+    ],
+    "why": "The video game theme was inspired by open-world games like Grand Theft Auto and became one of their most popular."
+   },
+   {
+    "q": "Which country won the 2021 Eurovision Song Contest with the rock band Måneskin and their song 'Zitti e buoni'?",
+    "a": [
+     "Italy",
+     "Switzerland",
+     "France",
+     "Finland"
+    ],
+    "why": "Måneskin scored 524 points to give Italy its third Eurovision victory, leading to massive global success."
+   },
+   {
+    "q": "Which American singer joined Queen as lead vocalist for their live tours starting in 2011?",
+    "a": [
+     "Adam Lambert",
+     "Mika",
+     "Nate Ruess",
+     "Darren Hayes"
+    ],
+    "why": "Adam Lambert first performed with Queen on American Idol in 2009 before officially touring with them from 2011."
+   }
+  ],
+  "mix": [
+   {
+    "q": "In the sitcom Only Fools and Horses, what is the name of the Peckham pub regularly visited by Del Boy and Rodney?",
+    "a": [
+     "The Nag's Head",
+     "The Black Dog",
+     "The Rusty Anchor",
+     "The Grapes"
+    ],
+    "why": "The Nag's Head is the iconic local pub run by landlord Mike Fisher in the classic BBC comedy."
+   },
+   {
+    "q": "Which English rock band released the critically acclaimed 1995 album 'The Bends'?",
+    "a": [
+     "Radiohead",
+     "Oasis",
+     "Pulp",
+     "Suede"
+    ],
+    "why": "Radiohead released 'The Bends' in March 1995, featuring hit singles like 'High and Dry' and 'Fake Plastic Trees'."
+   },
+   {
+    "q": "Which UK national park contains Scafell Pike, the highest mountain in England?",
+    "a": [
+     "Lake District",
+     "Peak District",
+     "Yorkshire Dales",
+     "North York Moors"
+    ],
+    "why": "Scafell Pike stands at 978 metres above sea level in the Lake District National Park in Cumbria."
+   },
+   {
+    "q": "In the 1993 sci-fi film Jurassic Park, which type of dinosaur spits venom at Dennis Nedry?",
+    "a": [
+     "Dilophosaurus",
+     "Velociraptor",
+     "Procompsognathus",
+     "Deinonychus"
+    ],
+    "why": "The Dilophosaurus blinds and paralyzes Nedry with venom inside his Jeep before killing him."
+   },
+   {
+    "q": "Which Scottish singer released the hit single 'Why' in 1992 as the lead track from her debut solo album 'Diva'?",
+    "a": [
+     "Annie Lennox",
+     "Sharleen Spiteri",
+     "K.D. Lang",
+     "Eddi Reader"
+    ],
+    "why": "Annie Lennox launched her successful solo career with 'Why' following the hiatus of Eurythmics."
+   },
+   {
+    "q": "Which real-world American city served as the primary inspiration for Vice City in the Grand Theft Auto series?",
+    "a": [
+     "Miami",
+     "Los Angeles",
+     "New York City",
+     "Las Vegas"
+    ],
+    "why": "Rockstar Games based Vice City on 1980s Miami, capturing its synthwave aesthetic and tropical atmosphere."
+   },
+   {
+    "q": "Which American rock band released the hit singles 'Sex on Fire' and 'Use Somebody' in 2008?",
+    "a": [
+     "Kings of Leon",
+     "The Killers",
+     "Foo Fighters",
+     "Maroon 5"
+    ],
+    "why": "Kings of Leon scored massive global hits with both singles from their 2008 album 'Only by the Night'."
+   },
+   {
+    "q": "Which Roman emperor ordered the construction of a stone wall across northern England in AD 122?",
+    "a": [
+     "Hadrian",
+     "Trajan",
+     "Antoninus Pius",
+     "Marcus Aurelius"
+    ],
+    "why": "Emperor Hadrian ordered the 73-mile wall built to defend the northern frontier of Roman Britain."
+   },
+   {
+    "q": "In Doctor Who, what does the 'D' stand for in the time machine acronym TARDIS?",
+    "a": [
+     "Dimension",
+     "Distance",
+     "Direction",
+     "Destiny"
+    ],
+    "why": "TARDIS stands for Time And Relative Dimension In Space (or Dimensions in later stories)."
+   },
+   {
+    "q": "Which Swedish pop group had international hits with 'All That She Wants' and 'The Sign' in the 1990s?",
+    "a": [
+     "Ace of Base",
+     "Roxette",
+     "A*Teens",
+     "The Cardigans"
+    ],
+    "why": "Ace of Base dominated charts worldwide in 1993 and 1994 with their reggae-fusion pop sound."
+   }
+  ]
+ }
+}

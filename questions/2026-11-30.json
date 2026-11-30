@@ -1,0 +1,263 @@
+{
+ "date": "2026-11-30",
+ "quizzes": {
+  "general": [
+   {
+    "q": "Which metal is liquid at standard room temperature and pressure?",
+    "a": [
+     "Mercury",
+     "Gallium",
+     "Caesium",
+     "Francium"
+    ],
+    "why": "Mercury has a melting point of -38.8 °C, making it liquid at room temperature."
+   },
+   {
+    "q": "What is the traditional collective noun for a group of crows?",
+    "a": [
+     "A murder",
+     "An unkindness",
+     "A conspiracy",
+     "A parliament"
+    ],
+    "why": "While ravens form an unkindness, crows famously assemble in a murder."
+   },
+   {
+    "q": "Who was British Prime Minister when the First World War began in 1914?",
+    "a": [
+     "H. H. Asquith",
+     "David Lloyd George",
+     "Ramsay MacDonald",
+     "Arthur Balfour"
+    ],
+    "why": "Asquith led Britain into war in 1914 before being ousted by Lloyd George in 1916."
+   },
+   {
+    "q": "Which botanical gives traditional gin its primary flavour?",
+    "a": [
+     "Juniper berry",
+     "Coriander seed",
+     "Angelica root",
+     "Cardamom pod"
+    ],
+    "why": "By law, spirits labelled as gin must have a predominant flavour of juniper."
+   },
+   {
+    "q": "What is the typographical name for the dot over the letters 'i' and 'j'?",
+    "a": [
+     "Tittle",
+     "Jot",
+     "Serif",
+     "Diacritic"
+    ],
+    "why": "Originating from the Latin 'titulus', tittle is the proper term for that dot."
+   }
+  ],
+  "pop": [
+   {
+    "q": "In the BBC comedy series The Mighty Boosh, what is the name of the alien shaman played by Michael Fielding?",
+    "a": [
+     "Naboo",
+     "Old Gregg",
+     "Bolo",
+     "Tony Harrison"
+    ],
+    "why": "Michael Fielding played Naboo the Enigma, the drug-addled alien shaman who shared a flat with Vince and Howard."
+   },
+   {
+    "q": "In the 1997 comedy film Austin Powers: International Man of Mystery, what is the name of Dr. Evil's hairless cat?",
+    "a": [
+     "Mr. Bigglesworth",
+     "Dr. Claw",
+     "Mr. Fluffy",
+     "Professor Paws"
+    ],
+    "why": "Mr. Bigglesworth started as a fluffy Persian cat before losing all his hair due to cryogenic freezing."
+   },
+   {
+    "q": "Which of the animated Tetley Tea Folk characters was known for wearing a flat cap and leading the group?",
+    "a": [
+     "Gaffer",
+     "Sydney",
+     "Maurice",
+     "Clarence"
+    ],
+    "why": "Gaffer was the flat-cap wearing boss of the Tetley Tea Folk, introduced alongside his tea-crafting crew in 1973."
+   },
+   {
+    "q": "What gel-like substance was famously used inside the original 1970s Stretch Armstrong action figure?",
+    "a": [
+     "Corn syrup",
+     "Silicone gel",
+     "Petroleum jelly",
+     "Liquid latex"
+    ],
+    "why": "Stretch Armstrong figures were filled with gelled corn syrup, allowing them to stretch up to four times their size."
+   },
+   {
+    "q": "In the classic 1990s UK TV show Gladiators, what was the final event contestants competed in at the end of each episode?",
+    "a": [
+     "The Eliminator",
+     "Hang Tough",
+     "Duel",
+     "Gauntlet"
+    ],
+    "why": "The Eliminator was the gruelling obstacle course featuring the infamous Travelator that decided the winner."
+   }
+  ],
+  "music": [
+   {
+    "q": "Which Australian singer spent five weeks at UK Number 1 in 1988 with 'I Should Be So Lucky'?",
+    "a": [
+     "Kylie Minogue",
+     "Natalie Imbruglia",
+     "Jason Donovan",
+     "Holly Valance"
+    ],
+    "why": "It was Kylie's first UK Number 1 single, kicking off her legendary pop career."
+   },
+   {
+    "q": "What was the title of Snow Patrol's multi-platinum 2006 album featuring the single 'Chasing Cars'?",
+    "a": [
+     "Eyes Open",
+     "Final Straw",
+     "Up to Now",
+     "Fallen Empires"
+    ],
+    "why": "'Eyes Open' became the best-selling album in the UK of 2006."
+   },
+   {
+    "q": "Which artist won the 2012 Eurovision Song Contest for Sweden with the hit single 'Euphoria'?",
+    "a": [
+     "Loreen",
+     "Måns Zelmerlöw",
+     "Eric Saade",
+     "Charlotte Perrelli"
+    ],
+    "why": "Loreen won Eurovision for Sweden in 2012 with 'Euphoria', and repeated the feat in 2023 with 'Tattoo'."
+   },
+   {
+    "q": "Which band featured lead singer Skin and scored a UK hit with 'Hedonism (Just Because You Feel Good)' in 1997?",
+    "a": [
+     "Skunk Anansie",
+     "Garbage",
+     "Republica",
+     "Guano Apes"
+    ],
+    "why": "Fronted by Skin, Skunk Anansie were one of the biggest British alt-rock bands of the late 1990s."
+   },
+   {
+    "q": "Who secured the UK Christmas Number 1 single in 1995 with 'Earth Song'?",
+    "a": [
+     "Michael Jackson",
+     "Take That",
+     "Boyzone",
+     "Simply Red"
+    ],
+    "why": "Michael Jackson kept 'Wonderwall' by Oasis and 'Father and Son' by Boyzone off the top spot."
+   }
+  ],
+  "mix": [
+   {
+    "q": "Which English ska band spent two weeks at number one on the UK singles chart in 1982 with 'House of Fun'?",
+    "a": [
+     "Madness",
+     "The Specials",
+     "The Selecter",
+     "Bad Manners"
+    ],
+    "why": "House of Fun was the only UK number one single achieved by Madness during their 1980s heyday."
+   },
+   {
+    "q": "Who was the original host of the iconic UK game show 'The Crystal Maze' from 1990 to 1993?",
+    "a": [
+     "Richard O'Brien",
+     "Edward Tudor-Pole",
+     "Craig Charles",
+     "Les Dennis"
+    ],
+    "why": "Richard O'Brien hosted the first four series of The Crystal Maze before Edward Tudor-Pole took over."
+   },
+   {
+    "q": "Which traditional Italian dessert has a name that literally translates to 'pick me up' in English?",
+    "a": [
+     "Tiramisu",
+     "Panna cotta",
+     "Zabaglione",
+     "Cannoli"
+    ],
+    "why": "Tiramisu comes from the Italian 'tirami su', referring to the caffeine hit from cocoa and espresso."
+   },
+   {
+    "q": "Which English music act, led by Mike Skinner, reached UK number one in 2004 with 'Dry Your Eyes'?",
+    "a": [
+     "The Streets",
+     "Plan B",
+     "Klaxons",
+     "Hard-Fi"
+    ],
+    "why": "Dry Your Eyes was the signature chart-topping single from The Streets' album A Grand Don't Come for Free."
+   },
+   {
+    "q": "Which English king led his army to victory against the French at the Battle of Agincourt in 1415?",
+    "a": [
+     "Henry V",
+     "Edward III",
+     "Henry IV",
+     "Richard II"
+    ],
+    "why": "Henry V led his outnumbered troops to a famous victory at Agincourt during the Hundred Years' War."
+   },
+   {
+    "q": "In the 1999 sci-fi movie 'The Matrix', what colour pill does Neo take to discover the truth about reality?",
+    "a": [
+     "Red",
+     "Blue",
+     "Green",
+     "Yellow"
+    ],
+    "why": "Morpheus offers Neo a choice between the blue pill to remain in ignorance or the red pill to see reality."
+   },
+   {
+    "q": "Which hit single by Natalie Imbruglia was originally recorded by the American rock band Ednaswap?",
+    "a": [
+     "Torn",
+     "Shiver",
+     "Wishing I Was There",
+     "Smoke"
+    ],
+    "why": "Natalie Imbruglia scored a massive worldwide hit with her 1997 cover of Ednaswap's song Torn."
+   },
+   {
+    "q": "In the BBC sitcom 'Men Behaving Badly', what is the name of Gary's flatmate played by Neil Morrissey?",
+    "a": [
+     "Tony",
+     "Dermot",
+     "Mark",
+     "Dave"
+    ],
+    "why": "Neil Morrissey joined the show in series two as Tony Smart, replacing Harry Enfield's character Dermot."
+   },
+   {
+    "q": "Which group of nine volcanic islands in the North Atlantic Ocean forms an autonomous region of Portugal?",
+    "a": [
+     "Azores",
+     "Madeira",
+     "Canary Islands",
+     "Balearic Islands"
+    ],
+    "why": "The Azores are a Portuguese archipelago located about 870 miles west of mainland Europe."
+   },
+   {
+    "q": "Which British indie rock band released the landmark 1997 album 'Urban Hymns'?",
+    "a": [
+     "The Verve",
+     "Cast",
+     "Ocean Colour Scene",
+     "Embrace"
+    ],
+    "why": "Urban Hymns by The Verve featured classic hits including Bitter Sweet Symphony and The Drugs Don't Work."
+   }
+  ]
+ }
+}
