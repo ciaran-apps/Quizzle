@@ -1,0 +1,263 @@
+{
+ "date": "2026-12-02",
+ "quizzes": {
+  "general": [
+   {
+    "q": "Which British tennis player reached four Wimbledon semi-finals between 1996 and 2002?",
+    "a": [
+     "Tim Henman",
+     "Greg Rusedski",
+     "Jeremy Bates",
+     "Andrew Castle"
+    ],
+    "why": "Known for 'Henman Hill', Tim reached the semi-finals in 1998, 1999, 2001, and 2002."
+   },
+   {
+    "q": "Which spirit is traditionally used to make a classic Mojito cocktail?",
+    "a": [
+     "White rum",
+     "Vodka",
+     "Gin",
+     "Tequila"
+    ],
+    "why": "This Cuban favourite traditionally uses white rum, fresh mint, lime juice, sugar, and soda water."
+   },
+   {
+    "q": "Which European country is famously shaped like a high-heeled boot?",
+    "a": [
+     "Italy",
+     "Greece",
+     "Croatia",
+     "Norway"
+    ],
+    "why": "The country's long, narrow shape with a toe and a heel makes it look exactly like a boot."
+   },
+   {
+    "q": "In 1997, which political party won a landslide victory in the UK general election?",
+    "a": [
+     "Labour Party",
+     "Conservative Party",
+     "Liberal Democrats",
+     "Green Party"
+    ],
+    "why": "Led by Tony Blair, 'New Labour' ended 18 years of Conservative rule with a massive majority."
+   },
+   {
+    "q": "How many legs does a lobster have, including its front claws?",
+    "a": [
+     "Ten",
+     "Eight",
+     "Twelve",
+     "Six"
+    ],
+    "why": "Lobsters are decapods, meaning 'ten-footed', with their front two legs evolved into large claws."
+   }
+  ],
+  "pop": [
+   {
+    "q": "Which 1990s toy was a furry, owl-like creature that could 'talk' to other units and spoke its own language, Furbish?",
+    "a": [
+     "Furby",
+     "Tamagotchi",
+     "Poo-Chi",
+     "Hatchimal"
+    ],
+    "why": "Launched in 1998, Furbies were the 'must-have' Christmas toy, eventually learning to speak English over time."
+   },
+   {
+    "q": "In the US teen drama Dawson's Creek, what is the name of the fictional town where Dawson, Joey and Pacey live?",
+    "a": [
+     "Capeside",
+     "Tree Hill",
+     "Sunnydale",
+     "Stars Hollow"
+    ],
+    "why": "The show was set in the coastal town of Capeside, Massachusetts, though it was actually filmed in North Carolina."
+   },
+   {
+    "q": "In the long-running Newcastle-based teen drama Byker Grove, what was the name of the rival youth club?",
+    "a": [
+     "Denton Burn",
+     "Shields Road",
+     "Grange Hill",
+     "The Den"
+    ],
+    "why": "Denton Burn was the rival club, often competing with the Grove in football matches and talent shows."
+   },
+   {
+    "q": "Which 2001 TV show was the first UK reality series to form a pop group, eventually creating the band Hear'Say?",
+    "a": [
+     "Popstars",
+     "Pop Idol",
+     "The X Factor",
+     "Making the Band"
+    ],
+    "why": "Popstars featured judges like Nigel Lythgoe and preceded the similar show Popstars: The Rivals."
+   },
+   {
+    "q": "Which William Shakespeare play served as the inspiration for the 1999 teen romantic comedy 10 Things I Hate About You?",
+    "a": [
+     "The Taming of the Shrew",
+     "Romeo and Juliet",
+     "Twelfth Night",
+     "A Midsummer Night's Dream"
+    ],
+    "why": "The film stars Julia Stiles as Kat and Heath Ledger as Patrick, based on the characters Katherine and Petruchio."
+   }
+  ],
+  "music": [
+   {
+    "q": "In the Spice Girls' 1997 movie 'Spice World', which actor played the group's manager, Clifford?",
+    "a": [
+     "Richard E. Grant",
+     "Alan Cumming",
+     "Roger Moore",
+     "Stephen Fry"
+    ],
+    "why": "Richard E. Grant played their frantic manager, while Alan Cumming played a documentary filmmaker following the band."
+   },
+   {
+    "q": "Which Boyzone member released a solo cover of the country song 'When You Say Nothing at All' in 1999?",
+    "a": [
+     "Ronan Keating",
+     "Keith Duffy",
+     "Stephen Gately",
+     "Shane Lynch"
+    ],
+    "why": "It featured on the soundtrack of the film Notting Hill and was Ronan's first solo number one single."
+   },
+   {
+    "q": "In 2002, which member became the first to leave S Club 7, leading the group to briefly rename themselves S Club?",
+    "a": [
+     "Paul Cattermole",
+     "Jo O'Meara",
+     "Rachel Stevens",
+     "Jon Lee"
+    ],
+    "why": "Paul left to rejoin his old nu-metal band Skua, and the remaining six members continued for one more year."
+   },
+   {
+    "q": "Which Girls Aloud member was the final person to be announced as part of the group during the 2002 final of 'Popstars: The Rivals'?",
+    "a": [
+     "Sarah Harding",
+     "Javine Hylton",
+     "Nicola Roberts",
+     "Kimberley Walsh"
+    ],
+    "why": "Sarah Harding took the final spot in the band, narrowly beating Javine Hylton in a tense TV moment."
+   },
+   {
+    "q": "In the iconic 1998 music video for '...Baby One More Time', what setting is used for Britney Spears' dance routines?",
+    "a": [
+     "A high school",
+     "A space station",
+     "A shopping mall",
+     "A circus tent"
+    ],
+    "why": "The video was filmed at Venice High School in Los Angeles, the same school used for the movie Grease."
+   }
+  ],
+  "mix": [
+   {
+    "q": "In the sitcom Sister, Sister, what are the first names of the identical twin sisters?",
+    "a": [
+     "Tia and Tamera",
+     "Tamara and Tia",
+     "Tamera and Toni",
+     "Tia and Toni"
+    ],
+    "why": "Tia Mowry and Tamera Mowry played the twin sisters separated at birth and reunited as teenagers."
+   },
+   {
+    "q": "Which African country is home to the ancient Great Pyramid of Giza?",
+    "a": [
+     "Egypt",
+     "Sudan",
+     "Morocco",
+     "Jordan"
+    ],
+    "why": "The Great Pyramid of Giza is the oldest and largest of the three pyramids in the Giza pyramid complex."
+   },
+   {
+    "q": "Which member of Take That was the first to leave the group in July 1995?",
+    "a": [
+     "Robbie Williams",
+     "Gary Barlow",
+     "Jason Orange",
+     "Mark Owen"
+    ],
+    "why": "Robbie Williams left the band to pursue a solo career, and the group eventually split up a year later."
+   },
+   {
+    "q": "What is the chemical symbol for the element Gold on the periodic table?",
+    "a": [
+     "Au",
+     "Ag",
+     "Gd",
+     "Go"
+    ],
+    "why": "The symbol Au is derived from the Latin word for gold, 'aurum'."
+   },
+   {
+    "q": "In Sabrina the Teenage Witch, what is the name of the family's talking black cat?",
+    "a": [
+     "Salem",
+     "Binx",
+     "Felix",
+     "Sylvester"
+    ],
+    "why": "Salem Saberhagen was a former warlock sentenced to live as a cat for trying to take over the world."
+   },
+   {
+    "q": "Where in the human body would you find the bone commonly known as the patella?",
+    "a": [
+     "Knee",
+     "Elbow",
+     "Shoulder",
+     "Ankle"
+    ],
+    "why": "The patella is a thick, circular-triangular bone which protects the front of the knee joint."
+   },
+   {
+    "q": "How many members were in the original 1998 line-up of the British girl group Sugababes?",
+    "a": [
+     "Three",
+     "Four",
+     "Two",
+     "Five"
+    ],
+    "why": "The original trio consisted of Mutya Buena, Keisha Buchanan and Siobhan Donaghy."
+   },
+   {
+    "q": "Which historical figure was the first of King Henry VIII's six wives?",
+    "a": [
+     "Catherine of Aragon",
+     "Anne Boleyn",
+     "Jane Seymour",
+     "Anne of Cleves"
+    ],
+    "why": "Catherine was the daughter of the Spanish monarchs and was previously married to Henry's brother, Arthur."
+   },
+   {
+    "q": "In the 1997 film Titanic, what is the surname of Leonardo DiCaprio’s character, Jack?",
+    "a": [
+     "Dawson",
+     "Calvert",
+     "Lovett",
+     "Hockley"
+    ],
+    "why": "Jack Dawson is a penniless artist who wins a third-class ticket onto the ship in a poker game."
+   },
+   {
+    "q": "Which legume is the primary ingredient used to make traditional hummus?",
+    "a": [
+     "Chickpeas",
+     "Lentils",
+     "Broad beans",
+     "Kidney beans"
+    ],
+    "why": "Hummus is a popular Middle Eastern dip made from cooked, mashed chickpeas blended with tahini and lemon."
+   }
+  ]
+ }
+}
