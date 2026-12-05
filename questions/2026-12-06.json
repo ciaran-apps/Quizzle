@@ -1,0 +1,263 @@
+{
+ "date": "2026-12-06",
+ "quizzes": {
+  "general": [
+   {
+    "q": "Which variety of nut is traditionally used to make classic Italian green pesto alla Genovese?",
+    "a": [
+     "Pine nut",
+     "Walnut",
+     "Cashew",
+     "Pistachio"
+    ],
+    "why": "Pine nuts are blended with fresh basil, garlic, parmesan, olive oil, and salt for the classic pesto."
+   },
+   {
+    "q": "Which US state is officially nicknamed 'The Sunshine State'?",
+    "a": [
+     "Florida",
+     "California",
+     "Hawaii",
+     "Arizona"
+    ],
+    "why": "Florida adopted 'The Sunshine State' as its official nickname in 1970, and it appears on licence plates."
+   },
+   {
+    "q": "What is the longest and strongest bone in the human body?",
+    "a": [
+     "Femur",
+     "Tibia",
+     "Fibula",
+     "Humerus"
+    ],
+    "why": "The femur (thigh bone) supports your body weight during high-impact movements like jumping."
+   },
+   {
+    "q": "Which kitchen appliance did Percy Spencer invent in 1945 after a radar magnetron melted a chocolate bar?",
+    "a": [
+     "Microwave oven",
+     "Electric toaster",
+     "Deep-fat fryer",
+     "Electric kettle"
+    ],
+    "why": "Spencer noticed his peanut candy bar had melted while standing beside an active radar magnetron!"
+   },
+   {
+    "q": "What is the typographical name for the punctuation mark that combines a question mark and an exclamation mark?",
+    "a": [
+     "Interrobang",
+     "Ampersand",
+     "Pilcrow",
+     "Asterism"
+    ],
+    "why": "Invented in 1962 by an ad executive, the interrobang blends 'interro' (question) and 'bang' (printers' exclamation)."
+   }
+  ],
+  "pop": [
+   {
+    "q": "On the Saturday-morning show SMTV Live, which game hosted by Dec involved guessing rhyming names for toy animals?",
+    "a": [
+     "Wonkey Donkey",
+     "Funky Monkey",
+     "Moody Cow",
+     "Cheeky Chimp"
+    ],
+    "why": "Dec famously lost his temper with young callers who couldn't figure out the rhyming answer!"
+   },
+   {
+    "q": "In March 2004, which founding member announced his departure from the Irish boyband Westlife?",
+    "a": [
+     "Brian McFadden",
+     "Nicky Byrne",
+     "Kian Egan",
+     "Mark Feehily"
+    ],
+    "why": "Brian left to focus on family life, and Westlife continued successfully as a quartet."
+   },
+   {
+    "q": "In an iconic 1992 episode of Byker Grove, which activity results in Ant McPartlin's character, PJ, being blinded?",
+    "a": [
+     "Paintballing",
+     "Laser tag",
+     "Go-karting",
+     "Archery"
+    ],
+    "why": "PJ was accidentally hit in the eyes during a match, prompting the iconic line: 'He cannae see!'"
+   },
+   {
+    "q": "Which body spray brand, a staple of 1990s PE kit bags, released a massively popular Spice Girls edition in 1997?",
+    "a": [
+     "Impulse",
+     "Charlie",
+     "So...?",
+     "Exclamation"
+    ],
+    "why": "Impulse Spice was an instant hit, packaged in a distinctive can featuring the band's silhouettes."
+   },
+   {
+    "q": "In the 2001 rom-com Bridget Jones's Diary, what colour does Bridget's soup accidentally turn at her dinner party?",
+    "a": [
+     "Blue",
+     "Purple",
+     "Bright pink",
+     "Green"
+    ],
+    "why": "Bridget tied her leeks using non-colourfast blue string, creating a memorable culinary disaster."
+   }
+  ],
+  "music": [
+   {
+    "q": "Which track gave R&B boyband Another Level their only UK Number 1 single in 1998?",
+    "a": [
+     "Freak Me",
+     "Be Alone No More",
+     "Guess I Was a Fool",
+     "From the Heart"
+    ],
+    "why": "'Freak Me' spent one week at the top of the UK Singles Chart in July 1998."
+   },
+   {
+    "q": "Which singer departed Eternal in 1995 after their debut album to launch a successful solo pop career?",
+    "a": [
+     "Louise Nurding",
+     "Kéllé Bryan",
+     "Easther Bennett",
+     "Vernie Bennett"
+    ],
+    "why": "Louise scored major solo hits like 'Naked' and 'Arms Around the World' after leaving the group."
+   },
+   {
+    "q": "What was the title of Take That's final studio album before their split was announced in February 1996?",
+    "a": [
+     "Nobody Else",
+     "Everything Changes",
+     "Take That & Party",
+     "Beautiful World"
+    ],
+    "why": "'Nobody Else' yielded massive hits like 'Back for Good' before the group disbanded in 1996."
+   },
+   {
+    "q": "Which double A-side gave Steps their first ever UK Number 1 single in January 1999?",
+    "a": [
+     "Heartbeat / Tragedy",
+     "Better Best Forgotten",
+     "One for Sorrow",
+     "Last Thing on My Mind"
+    ],
+    "why": "The Bee Gees cover 'Tragedy' alongside 'Heartbeat' climbed to the top spot after eight weeks on the chart."
+   },
+   {
+    "q": "Which debut single introduced Manchester sister trio Cleopatra to the UK Top 5 in 1998?",
+    "a": [
+     "Cleopatra's Theme",
+     "Life Ain't Easy",
+     "I Want You Back",
+     "A Touch of Love"
+    ],
+    "why": "'Cleopatra's Theme' went to Number 3 in 1998, famously backed by the catchphrase 'Cleopatra, Comin' Atcha!'."
+   }
+  ],
+  "mix": [
+   {
+    "q": "Which boyband scored a huge 1994 UK Christmas number one with the ballad 'Stay Another Day'?",
+    "a": [
+     "East 17",
+     "Boyzone",
+     "Take That",
+     "Bad Boys Inc"
+    ],
+    "why": "East 17 beat Mariah Carey to the coveted 1994 Christmas number one spot with their snowy ballad."
+   },
+   {
+    "q": "Which planet in our solar system is affectionately known as the Red Planet?",
+    "a": [
+     "Mars",
+     "Jupiter",
+     "Venus",
+     "Mercury"
+    ],
+    "why": "Mars gets its distinctive reddish colour from the large amount of iron oxide on its surface."
+   },
+   {
+    "q": "In the supernatural drama 'Buffy the Vampire Slayer', what is the first name of Buffy's Watcher, Mr Giles?",
+    "a": [
+     "Rupert",
+     "Arthur",
+     "Colin",
+     "Alastair"
+    ],
+    "why": "Rupert Giles, played by Anthony Head, served as Buffy's mentor and the Sunnydale High librarian."
+   },
+   {
+    "q": "Which type of light pastry dough is traditionally used to make profiteroles and eclairs?",
+    "a": [
+     "Choux",
+     "Filo",
+     "Puff",
+     "Shortcrust"
+    ],
+    "why": "Choux pastry uses high moisture to create steam during baking, puffing up hollow pastries."
+   },
+   {
+    "q": "Which 2002 debut single gave Girls Aloud the coveted UK Christmas number one?",
+    "a": [
+     "Sound of the Underground",
+     "No Good Advice",
+     "Jump",
+     "Life Got Cold"
+    ],
+    "why": "Girls Aloud won Popstars: The Rivals and shot straight to the top of the Christmas chart in 2002."
+   },
+   {
+    "q": "Which English noblewoman famously ruled as monarch of England for just nine days in July 1553?",
+    "a": [
+     "Lady Jane Grey",
+     "Mary of Guise",
+     "Margaret Beaufort",
+     "Catherine Parr"
+    ],
+    "why": "The teenage Lady Jane Grey was deposed after nine days by Mary I and executed the following year."
+   },
+   {
+    "q": "In the 2004 teen comedy 'Mean Girls', on which day of the week do the Plastics always wear pink?",
+    "a": [
+     "Wednesday",
+     "Friday",
+     "Tuesday",
+     "Monday"
+    ],
+    "why": "Karen famously explains the dress code rule: \"On Wednesdays we wear pink!\""
+   },
+   {
+    "q": "What is the capital city of Spain?",
+    "a": [
+     "Madrid",
+     "Barcelona",
+     "Seville",
+     "Valencia"
+    ],
+    "why": "Madrid has been the capital and heart of the Spanish monarchy since the 16th century."
+   },
+   {
+    "q": "What was the title of 5ive's debut UK hit single, released in December 1997?",
+    "a": [
+     "Slam Dunk (Da Funk)",
+     "Everybody Get Up",
+     "When the Lights Go Out",
+     "Got the Feelin'"
+    ],
+    "why": "Produced by Denniz Pop and Max Martin, it introduced the five-piece boyband straight into the Top 10."
+   },
+   {
+    "q": "What is the collective noun used for a group of lions?",
+    "a": [
+     "A pride",
+     "A pack",
+     "A troop",
+     "A clan"
+    ],
+    "why": "Lions are unique among big cats for living in social family units known as prides."
+   }
+  ]
+ }
+}

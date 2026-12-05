@@ -1,0 +1,263 @@
+{
+ "date": "2026-12-05",
+ "quizzes": {
+  "general": [
+   {
+    "q": "What is the collective noun for a group of flamingos?",
+    "a": [
+     "A flamboyance",
+     "A dazzle",
+     "A pride",
+     "A gaggle"
+    ],
+    "why": "A group of flamingos is known as a flamboyance, perfectly suiting their vibrant pink plumage!"
+   },
+   {
+    "q": "Which Swedish chemist invented dynamite in 1867?",
+    "a": [
+     "Alfred Nobel",
+     "Svante Arrhenius",
+     "Anders Celsius",
+     "Carl Linnaeus"
+    ],
+    "why": "Alfred Nobel patented dynamite in 1867 and later used his vast fortune to establish the Nobel Prizes."
+   },
+   {
+    "q": "In which year did the United Kingdom hand sovereignty of Hong Kong over to China?",
+    "a": [
+     "1997",
+     "1995",
+     "1999",
+     "1993"
+    ],
+    "why": "The official handover ceremony took place on 1 July 1997, ending over 150 years of British administration."
+   },
+   {
+    "q": "Which popular sweet flavouring is derived from the cured seed pods of an orchid plant?",
+    "a": [
+     "Vanilla",
+     "Cinnamon",
+     "Cardamom",
+     "Nutmeg"
+    ],
+    "why": "Vanilla comes from the seed pods of the Vanilla planifolia orchid, originally native to Mexico."
+   },
+   {
+    "q": "What is the anatomical name for the human kneecap?",
+    "a": [
+     "Patella",
+     "Fibula",
+     "Tibia",
+     "Femur"
+    ],
+    "why": "The patella is the small, triangular bone that protects and supports the front of the knee joint."
+   }
+  ],
+  "pop": [
+   {
+    "q": "Who co-hosted the music show CD:UK alongside Ant & Dec from its launch in 1998?",
+    "a": [
+     "Cat Deeley",
+     "Fearne Cotton",
+     "Holly Willoughby",
+     "Gail Porter"
+    ],
+    "why": "Cat Deeley fronted SMTV Live and CD:UK with Ant & Dec before hosting Stars in Their Eyes."
+   },
+   {
+    "q": "In Buffy the Vampire Slayer, what is the name of Buffy's British mentor and high school librarian?",
+    "a": [
+     "Rupert Giles",
+     "Wesley Wyndam-Pryce",
+     "Ethan Rayne",
+     "Quentin Travers"
+    ],
+    "why": "Anthony Head played the tea-loving Rupert Giles, Buffy's loyal Watcher in Sunnydale."
+   },
+   {
+    "q": "In the very first UK series of Big Brother in 2000, which housemate earned the nickname 'Nasty'?",
+    "a": [
+     "Nick Bateman",
+     "Craig Phillips",
+     "Darren Ramsay",
+     "Tom McDermott"
+    ],
+    "why": "Nick Bateman was dramatically confronted by fellow housemates after smuggling voting notes."
+   },
+   {
+    "q": "Which 1990s British boyband scored a UK Christmas Number One in 1994 with 'Stay Another Day'?",
+    "a": [
+     "East 17",
+     "Take That",
+     "Boyzone",
+     "5ive"
+    ],
+    "why": "East 17 beat Mariah Carey to the 1994 festive top spot sporting oversized white parkas."
+   },
+   {
+    "q": "The classic 1995 teen comedy film Clueless is a loose modern adaptation of which Jane Austen novel?",
+    "a": [
+     "Emma",
+     "Pride and Prejudice",
+     "Sense and Sensibility",
+     "Persuasion"
+    ],
+    "why": "Director Amy Heckerling based Alicia Silverstone's stylish Cher Horowitz on Austen's Emma."
+   }
+  ],
+  "music": [
+   {
+    "q": "Which boyband collaborated with rock band Queen on a UK Number 1 cover of 'We Will Rock You' in 2000?",
+    "a": [
+     "Five",
+     "Boyzone",
+     "A1",
+     "Damage"
+    ],
+    "why": "Five teamed up with Brian May and Roger Taylor to take the rock anthem to the top of the chart!"
+   },
+   {
+    "q": "Which Irish girl group scored UK Number 1 hits with their first four singles, including 'C'est la Vie'?",
+    "a": [
+     "B*Witched",
+     "Cleopatra",
+     "Honeyz",
+     "Eternal"
+    ],
+    "why": "B*Witched made history in 1998 and 1999 with four consecutive UK Number 1 debut singles."
+   },
+   {
+    "q": "At age 15, who became the youngest solo artist to debut at Number 1 on the UK Singles Chart in 1998?",
+    "a": [
+     "Billie Piper",
+     "Britney Spears",
+     "Christina Aguilera",
+     "Samantha Mumba"
+    ],
+    "why": "Billie Piper was just 15 when 'Because We Want To' topped the UK Singles Chart in July 1998."
+   },
+   {
+    "q": "Which All Saints single was featured on the soundtrack of the 2000 Leonardo DiCaprio film 'The Beach'?",
+    "a": [
+     "Pure Shores",
+     "Never Ever",
+     "Black Coffee",
+     "Under the Bridge"
+    ],
+    "why": "Produced by William Orbit, 'Pure Shores' was written for the film and reached UK Number 1 in 2000."
+   },
+   {
+    "q": "Which 90s boyband, fronted by Lee Brennan, scored a UK Number 1 single in 1999 with 'A Little Bit More'?",
+    "a": [
+     "911",
+     "A1",
+     "Another Level",
+     "Damage"
+    ],
+    "why": "Lee, Jimmy, and Spike topped the charts in January 1999 with their cover of the Dr. Hook classic."
+   }
+  ],
+  "mix": [
+   {
+    "q": "Who shared lead vocals with Stephen Gately in the Irish boyband Boyzone?",
+    "a": [
+     "Ronan Keating",
+     "Keith Duffy",
+     "Shane Lynch",
+     "Mikey Graham"
+    ],
+    "why": "Ronan and Stephen sang virtually all the lead vocals on Boyzone's hits."
+   },
+   {
+    "q": "Which pop group was formed on the 2001 ITV reality show 'Popstars'?",
+    "a": [
+     "Hear'Say",
+     "Liberty X",
+     "Girls Aloud",
+     "One True Voice"
+    ],
+    "why": "Hear'Say won the show, while the runners-up formed Liberty X."
+   },
+   {
+    "q": "In the US teen drama Dawson's Creek, who played Joey Potter?",
+    "a": [
+     "Katie Holmes",
+     "Michelle Williams",
+     "Busy Philipps",
+     "Keri Russell"
+    ],
+    "why": "Katie Holmes played Joey, the girl next door caught in a love triangle."
+   },
+   {
+    "q": "Atomic Kitten topped the UK singles chart in 2001 with a cover of which Bangles song?",
+    "a": [
+     "Eternal Flame",
+     "Manic Monday",
+     "Walk Like an Egyptian",
+     "In Your Room"
+    ],
+    "why": "Their cover followed the massive success of 'Whole Again' earlier that year."
+   },
+   {
+    "q": "Which 1998 Steps track was released as a double A-side with 'Heartbeat'?",
+    "a": [
+     "Tragedy",
+     "One for Sorrow",
+     "Better Best Forgotten",
+     "5, 6, 7, 8"
+    ],
+    "why": "The Bee Gees cover earned Steps their very first UK number one single!"
+   },
+   {
+    "q": "The 1999 teen film '10 Things I Hate About You' is based on which Shakespeare play?",
+    "a": [
+     "The Taming of the Shrew",
+     "A Midsummer Night's Dream",
+     "Much Ado About Nothing",
+     "Twelfth Night"
+    ],
+    "why": "The film modernised the classic play, setting it in a Seattle high school."
+   },
+   {
+    "q": "Which deep-voiced singer completed the lineup of *NSYNC alongside JT, JC, Chris, and Joey?",
+    "a": [
+     "Lance Bass",
+     "Nick Lachey",
+     "AJ McLean",
+     "Ashley Parker Angel"
+    ],
+    "why": "Lance Bass brought the trademark low bass harmonies to the boyband."
+   },
+   {
+    "q": "Which British-Norwegian boyband topped the UK charts in 2000 with a cover of 'Take On Me'?",
+    "a": [
+     "A1",
+     "Damage",
+     "3SL",
+     "Ultimate Kaos"
+    ],
+    "why": "A1 scored their first UK number one with their high-energy A-ha cover."
+   },
+   {
+    "q": "What is the capital city of Canada?",
+    "a": [
+     "Ottawa",
+     "Toronto",
+     "Montreal",
+     "Vancouver"
+    ],
+    "why": "Queen Victoria chose Ottawa as the capital of Canada in 1857."
+   },
+   {
+    "q": "Which British king was on the throne during the Great Fire of London in 1666?",
+    "a": [
+     "Charles II",
+     "James II",
+     "Charles I",
+     "William III"
+    ],
+    "why": "Charles II took an active role in directing firefighting efforts in 1666."
+   }
+  ]
+ }
+}
