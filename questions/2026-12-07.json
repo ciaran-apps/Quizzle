@@ -1,0 +1,263 @@
+{
+ "date": "2026-12-07",
+ "quizzes": {
+  "general": [
+   {
+    "q": "Which festive greeting was sent in the world's very first mobile phone text message in 1992?",
+    "a": [
+     "Merry Christmas",
+     "Happy New Year",
+     "Happy Holidays",
+     "Season's Greetings"
+    ],
+    "why": "Engineer Neil Papworth sent the seasonal message from his computer to an Orbitel handset."
+   },
+   {
+    "q": "What colour is the skin of a polar bear beneath its white fur?",
+    "a": [
+     "Black",
+     "Pink",
+     "White",
+     "Grey"
+    ],
+    "why": "Polar bears have black skin beneath their translucent fur to absorb and trap heat from the sun."
+   },
+   {
+    "q": "Which type of light pastry is traditionally used to make profiteroles and eclairs?",
+    "a": [
+     "Choux pastry",
+     "Puff pastry",
+     "Filo pastry",
+     "Shortcrust pastry"
+    ],
+    "why": "Choux pastry uses high moisture to create steam in the oven, which puffs up the hollow dough."
+   },
+   {
+    "q": "In which year did the Berlin Wall fall, paving the way for German reunification?",
+    "a": [
+     "1989",
+     "1991",
+     "1987",
+     "1985"
+    ],
+    "why": "The Berlin Wall fell on 9 November 1989, leading to official German reunification in 1990."
+   },
+   {
+    "q": "What is the hardest naturally occurring substance in the human body?",
+    "a": [
+     "Tooth enamel",
+     "Bone",
+     "Cartilage",
+     "Keratin"
+    ],
+    "why": "Tooth enamel is composed of around 96% mineral, making it even harder and denser than bone."
+   }
+  ],
+  "pop": [
+   {
+    "q": "Who co-presented BBC Saturday-morning show Live & Kicking alongside Zoe Ball from 1996 to 1999?",
+    "a": [
+     "Jamie Theakston",
+     "Andi Peters",
+     "John Barrowman",
+     "Steve Wilson"
+    ],
+    "why": "Jamie Theakston teamed up with Zoe Ball to front the golden era of Live & Kicking every Saturday morning."
+   },
+   {
+    "q": "Which hit 1990s British boyband featured members Scott, Ritchie, Abs, Sean, and J?",
+    "a": [
+     "Five",
+     "911",
+     "A1",
+     "Another Level"
+    ],
+    "why": "Five scored three UK number-one singles before initially splitting in 2001."
+   },
+   {
+    "q": "In the Australian soap opera Home and Away, what is the name of the coastal town where the series is set?",
+    "a": [
+     "Summer Bay",
+     "Erinsborough",
+     "Beacon Bay",
+     "Palm Beach"
+    ],
+    "why": "Summer Bay has been the sun-drenched fictional home of Alf Stewart and the coastal residents since 1988."
+   },
+   {
+    "q": "In the 2004 teen comedy Mean Girls, what is the name of the scrapbook containing nasty rumours about classmates?",
+    "a": [
+     "The Burn Book",
+     "The Slam Book",
+     "The Black Book",
+     "The Pink Book"
+    ],
+    "why": "The Plastics filled the Burn Book with cruel rumours before Regina George leaked it to the school."
+   },
+   {
+    "q": "In the hit sitcom Friends, what is Chandler Bing's notoriously embarrassing middle name?",
+    "a": [
+     "Muriel",
+     "Francis",
+     "Eugene",
+     "Marion"
+    ],
+    "why": "Chandler confesses his middle name is Muriel in season eight, explaining it is an old family name."
+   }
+  ],
+  "music": [
+   {
+    "q": "Which song gave East 17 the UK Christmas Number 1 single in 1994?",
+    "a": [
+     "Stay Another Day",
+     "Deep",
+     "It's Alright",
+     "House of Love"
+    ],
+    "why": "Stay Another Day famously held off Mariah Carey to become the 1994 Christmas Number 1."
+   },
+   {
+    "q": "Which American R&B girl group had a huge UK smash in 1999 with 'No Scrubs'?",
+    "a": [
+     "TLC",
+     "Destiny's Child",
+     "En Vogue",
+     "SWV"
+    ],
+    "why": "TLC scored one of the biggest pop and R&B anthems of the late 90s with No Scrubs."
+   },
+   {
+    "q": "Which Eurodance pop group had a massive UK Number 1 hit in 1997 with 'Barbie Girl'?",
+    "a": [
+     "Aqua",
+     "Vengaboys",
+     "Cartoons",
+     "Whigfield"
+    ],
+    "why": "Danish-Norwegian group Aqua spent four weeks at the top of the UK chart with the song."
+   },
+   {
+    "q": "What was the title of Robbie Williams' debut solo single, released in July 1996?",
+    "a": [
+     "Freedom",
+     "Angels",
+     "Old Before I Die",
+     "South of the Border"
+    ],
+    "why": "Robbie covered George Michael's 1990 hit Freedom as his first solo single after Take That."
+   },
+   {
+    "q": "Which iconic outfit did Geri Halliwell wear while performing at the 1997 Brit Awards?",
+    "a": [
+     "Union Jack minidress",
+     "Leopard print catsuit",
+     "American flag dress",
+     "Tartan school uniform"
+    ],
+    "why": "The dress, made from a tea towel, became one of the most famous fashion moments in pop history."
+   }
+  ],
+  "mix": [
+   {
+    "q": "Which Irish girl group scored a UK number one single in 1998 with their debut track 'C'est la Vie'?",
+    "a": [
+     "B*Witched",
+     "Cleopatra",
+     "Honeyz",
+     "All Saints"
+    ],
+    "why": "Twin sisters Edele and Keavy Lynch formed the denim-loving pop group with Lindsay Armaou and Sinéad O'Carroll."
+   },
+   {
+    "q": "Which member of Take That topped the UK singles chart in July 1996 with his debut solo ballad 'Forever Love'?",
+    "a": [
+     "Gary Barlow",
+     "Mark Owen",
+     "Howard Donald",
+     "Jason Orange"
+    ],
+    "why": "Gary Barlow reached number one just five months after Take That announced their original split."
+   },
+   {
+    "q": "Which body of water separates the island of Ireland from Great Britain?",
+    "a": [
+     "Irish Sea",
+     "North Sea",
+     "Celtic Sea",
+     "English Channel"
+    ],
+    "why": "The Irish Sea is linked to the Atlantic Ocean by St George's Channel and the North Channel."
+   },
+   {
+    "q": "In the 1999 teen comedy 'She's All That', which actress plays the awkward art student Laney Boggs?",
+    "a": [
+     "Rachael Leigh Cook",
+     "Julia Stiles",
+     "Reese Witherspoon",
+     "Sarah Michelle Gellar"
+    ],
+    "why": "Rachael Leigh Cook starred alongside Freddie Prinze Jr. in the classic high-school makeover hit."
+   },
+   {
+    "q": "What is the primary gas found in natural gas, widely used for domestic heating and cooking?",
+    "a": [
+     "Methane",
+     "Propane",
+     "Butane",
+     "Ethane"
+    ],
+    "why": "Methane is a colourless, odourless hydrocarbon gas that typically makes up over 85% of natural gas."
+   },
+   {
+    "q": "Which US brother trio topped the UK singles chart in 1997 with their infectious pop smash 'MMMBop'?",
+    "a": [
+     "Hanson",
+     "The Moffatts",
+     "Jonas Brothers",
+     "BBMak"
+    ],
+    "why": "Brothers Isaac, Taylor, and Zac Hanson scored a massive global number one hit while still teenagers."
+   },
+   {
+    "q": "Which British queen reigned for over 63 years, from June 1837 until her death in January 1901?",
+    "a": [
+     "Queen Victoria",
+     "Queen Anne",
+     "Queen Elizabeth I",
+     "Queen Mary I"
+    ],
+    "why": "Queen Victoria's reign was the longest in British history until Queen Elizabeth II surpassed it in 2015."
+   },
+   {
+    "q": "In the 1990s US teen drama 'Beverly Hills, 90210', what is the name of the diner where the gang hangs out?",
+    "a": [
+     "The Peach Pit",
+     "The Max",
+     "Central Perk",
+     "The Bronze"
+    ],
+    "why": "The Peach Pit was run by Nat Bussichio and became the gang's favourite after-school hangout."
+   },
+   {
+    "q": "Which Roman numeral is used to represent the number 50?",
+    "a": [
+     "L",
+     "C",
+     "D",
+     "V"
+    ],
+    "why": "In Roman numerals, L stands for 50, while C represents 100 and D represents 500."
+   },
+   {
+    "q": "Which girl group scored a UK number one single in 2000 with the William Orbit-produced track 'Pure Shores'?",
+    "a": [
+     "All Saints",
+     "Eternal",
+     "Mis-Teeq",
+     "Solid HarmoniE"
+    ],
+    "why": "Pure Shores was written for the film 'The Beach' and went on to win an Ivor Novello Award."
+   }
+  ]
+ }
+}
