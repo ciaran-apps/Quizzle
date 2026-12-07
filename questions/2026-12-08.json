@@ -1,0 +1,263 @@
+{
+ "date": "2026-12-08",
+ "quizzes": {
+  "general": [
+   {
+    "q": "Which South American country is the only one with coastlines on both the Pacific Ocean and the Caribbean Sea?",
+    "a": [
+     "Colombia",
+     "Venezuela",
+     "Ecuador",
+     "Peru"
+    ],
+    "why": "Colombia's unique location gives it coastlines on both the North Pacific Ocean and the Caribbean Sea."
+   },
+   {
+    "q": "Which popular Italian coffee drink is named after the colour of the robes worn by Capuchin friars?",
+    "a": [
+     "Cappuccino",
+     "Espresso",
+     "Macchiato",
+     "Americano"
+    ],
+    "why": "Cappuccino takes its name from Capuchin friars, whose brown hooded robes match the shade of the drink."
+   },
+   {
+    "q": "Which biological pigment is primarily responsible for the colour of human skin, hair, and eyes?",
+    "a": [
+     "Melanin",
+     "Keratin",
+     "Collagen",
+     "Carotene"
+    ],
+    "why": "Melanin is produced by melanocytes and determines skin tone, eye colour, and hair pigmentation."
+   },
+   {
+    "q": "Which Roman emperor commissioned the famous stone wall built across northern England starting in AD 122?",
+    "a": [
+     "Hadrian",
+     "Antoninus Pius",
+     "Trajan",
+     "Vespasian"
+    ],
+    "why": "Emperor Hadrian ordered the 73-mile stone wall to mark the northwest frontier of the Roman Empire."
+   },
+   {
+    "q": "What is the collective noun for a group of hedgehogs?",
+    "a": [
+     "A prickle",
+     "A quill",
+     "A parcel",
+     "A cluster"
+    ],
+    "why": "A group of hedgehogs is whimsically called a prickle, referring to their sharp spines."
+   }
+  ],
+  "pop": [
+   {
+    "q": "Who voiced the fast-talking, flame-haired villain Hades in Disney's 1997 animated film Hercules?",
+    "a": [
+     "James Woods",
+     "Danny DeVito",
+     "Robin Williams",
+     "Eddie Murphy"
+    ],
+    "why": "James Woods provided the iconic, fast-talking voice for the Lord of the Underworld."
+   },
+   {
+    "q": "Who finished as runner-up to Will Young in the dramatic final of the first UK Pop Idol in 2002?",
+    "a": [
+     "Gareth Gates",
+     "Darius Danesh",
+     "Rik Waller",
+     "Zoe Birkett"
+    ],
+    "why": "Gareth Gates took second place in 2002 after one of the most famous phone votes in UK TV history."
+   },
+   {
+    "q": "Which Japanese toy company created the virtual pet craze Tamagotchi, launched in the UK in 1997?",
+    "a": [
+     "Bandai",
+     "Tomy",
+     "Hasbro",
+     "Takara"
+    ],
+    "why": "Bandai released the key-ring virtual pet, causing a massive school playground sensation in 1997."
+   },
+   {
+    "q": "In the Australian soap opera Neighbours, what is the name of the fictional suburb where Ramsay Street is set?",
+    "a": [
+     "Erinsborough",
+     "Summer Bay",
+     "Ferndale",
+     "Oakhaven"
+    ],
+    "why": "Ramsay Street is located in Erinsborough, a fictional suburb of Melbourne."
+   },
+   {
+    "q": "Which footwear brand became a major 1990s trend for its ultra-chunky platform trainers worn by the Spice Girls?",
+    "a": [
+     "Buffalo",
+     "Rocket Dog",
+     "Kickers",
+     "Skechers"
+    ],
+    "why": "Buffalo London's huge platform trainers were a defining fashion item of late-90s pop culture."
+   }
+  ],
+  "music": [
+   {
+    "q": "Which UK boyband featured members Abs Breen, Ritchie Neville, and Scott Robinson?",
+    "a": [
+     "Five",
+     "911",
+     "Another Level",
+     "East 17"
+    ],
+    "why": "Abs, Ritchie, Scott, J, and Sean formed Five in 1997, scoring hits like Keep On Movin'."
+   },
+   {
+    "q": "Which 1994 TLC album featured the smash hit singles 'Creep' and 'Waterfalls'?",
+    "a": [
+     "CrazySexyCool",
+     "FanMail",
+     "Ooooooohhh... On the TLC Tip",
+     "3D"
+    ],
+    "why": "CrazySexyCool was a massive hit, making TLC one of the best-selling female groups of all time."
+   },
+   {
+    "q": "Which UK magazine originally gave the Spice Girls their iconic nicknames like Posh and Sporty in 1996?",
+    "a": [
+     "Top of the Pops magazine",
+     "Smash Hits magazine",
+     "NME magazine",
+     "The Sun"
+    ],
+    "why": "Top of the Pops magazine coined the famous nicknames in a 1996 feature, and the group adopted them."
+   },
+   {
+    "q": "Which 1997 single became Robbie Williams' signature solo ballad after leaving Take That?",
+    "a": [
+     "Angels",
+     "Millennium",
+     "She's the One",
+     "No Regrets"
+    ],
+    "why": "Angels was released in December 1997 and became Robbie's biggest-selling single in the UK."
+   },
+   {
+    "q": "Which Irish boyband scored their first UK Number 1 single in 1996 with a cover of 'Words'?",
+    "a": [
+     "Boyzone",
+     "Westlife",
+     "911",
+     "MN8"
+    ],
+    "why": "Boyzone had six UK Number 1 singles, starting with their cover of Words in October 1996."
+   }
+  ],
+  "mix": [
+   {
+    "q": "Which track was the Spice Girls' debut UK number one single, released in July 1996?",
+    "a": [
+     "Wannabe",
+     "Say You'll Be There",
+     "2 Become 1",
+     "Who Do You Think You Are"
+    ],
+    "why": "Wannabe launched Spice Mania across the globe and spent seven weeks at number one in the UK."
+   },
+   {
+    "q": "What is the capital city of Northern Ireland?",
+    "a": [
+     "Belfast",
+     "Derry",
+     "Armagh",
+     "Lisburn"
+    ],
+    "why": "Belfast has been the official capital city of Northern Ireland since 1921."
+   },
+   {
+    "q": "In the US comedy series 'Friends', what is the name of Joey's beloved bedtime penguin toy?",
+    "a": [
+     "Hugsy",
+     "Waddles",
+     "Barnaby",
+     "Pingu"
+    ],
+    "why": "Joey was extremely protective of his favourite bedtime penguin pal, Hugsy!"
+   },
+   {
+    "q": "Which creature is the largest land mammal currently living on Earth?",
+    "a": [
+     "African elephant",
+     "Hippopotamus",
+     "White rhinoceros",
+     "Giraffe"
+    ],
+    "why": "African bush elephants can weigh up to six tonnes, making them the largest land mammals."
+   },
+   {
+    "q": "Which American teen pop star had a massive 1999 UK debut single with '...Baby One More Time'?",
+    "a": [
+     "Britney Spears",
+     "Christina Aguilera",
+     "Mandy Moore",
+     "Jessica Simpson"
+    ],
+    "why": "Britney's iconic debut single launched her to international superstardom in 1999."
+   },
+   {
+    "q": "Which British monarch was the father of Queen Elizabeth II?",
+    "a": [
+     "George VI",
+     "Edward VIII",
+     "George V",
+     "Edward VII"
+    ],
+    "why": "King George VI reigned from 1936 until his death in 1952, when Elizabeth became Queen."
+   },
+   {
+    "q": "In the 2001 comedy film 'Legally Blonde', what is the name of Reese Witherspoon's character?",
+    "a": [
+     "Elle Woods",
+     "Cher Horowitz",
+     "Kat Stratford",
+     "Laney Boggs"
+    ],
+    "why": "Elle Woods heads to Harvard Law School to win back her ex-boyfriend in this 2001 hit."
+   },
+   {
+    "q": "Which vegetable is finely cut and fermented to make the traditional dish sauerkraut?",
+    "a": [
+     "Cabbage",
+     "Turnip",
+     "Cauliflower",
+     "Radish"
+    ],
+    "why": "Sauerkraut is finely shredded raw cabbage that has been fermented by lactic acid bacteria."
+   },
+   {
+    "q": "Which song gave Take That their very first UK number one single in 1993?",
+    "a": [
+     "Pray",
+     "Relight My Fire",
+     "Babe",
+     "Could It Be Magic"
+    ],
+    "why": "Pray reached number one in July 1993, kicking off Take That's incredible streak of chart-toppers."
+   },
+   {
+    "q": "Who authored the hit 1996 novel 'Bridget Jones's Diary'?",
+    "a": [
+     "Helen Fielding",
+     "Marian Keyes",
+     "Sophie Kinsella",
+     "Jojo Moyes"
+    ],
+    "why": "Helen Fielding created Bridget Jones as a newspaper column before writing the bestselling book."
+   }
+  ]
+ }
+}
