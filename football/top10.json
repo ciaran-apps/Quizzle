@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "clubs": [
   {
    "key": "manutd",
@@ -75,7 +75,7 @@
      "name": "Bruno Fernandes",
      "first": "Bruno Miguel",
      "last": "Borges Fernandes",
-     "value": 75,
+     "value": 76,
      "active": true
     },
     {
@@ -299,19 +299,19 @@
     },
     {
      "rank": 6,
+     "name": "Virgil van Dijk",
+     "first": "Virgil",
+     "last": "van Dijk",
+     "value": 286,
+     "active": true
+    },
+    {
+     "rank": 7,
      "name": "Pepe Reina",
      "first": "Pepe",
      "last": "Reina",
      "value": 285,
      "active": false
-    },
-    {
-     "rank": 7,
-     "name": "Virgil van Dijk",
-     "first": "Virgil",
-     "last": "van Dijk",
-     "value": 284,
-     "active": true
     },
     {
      "rank": 8,
@@ -326,7 +326,7 @@
      "name": "Alisson Becker",
      "first": "Alisson Ramsés",
      "last": "Becker",
-     "value": 267,
+     "value": 269,
      "active": true
     },
     {
@@ -695,7 +695,7 @@
      "name": "Erling Haaland",
      "first": "Erling",
      "last": "Haaland",
-     "value": 122,
+     "value": 124,
      "active": true
     },
     {
@@ -841,7 +841,7 @@
      "name": "Phil Foden",
      "first": "Phil",
      "last": "Foden",
-     "value": 235,
+     "value": 236,
      "active": true
     }
    ]
