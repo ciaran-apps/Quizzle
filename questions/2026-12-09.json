@@ -1,0 +1,263 @@
+{
+ "date": "2026-12-09",
+ "quizzes": {
+  "general": [
+   {
+    "q": "Which classic cocktail, popularised in the 1990s, is made with vodka, triple sec, cranberry juice, and lime juice?",
+    "a": [
+     "Cosmopolitan",
+     "Sex on the Beach",
+     "French Martini",
+     "Long Island Iced Tea"
+    ],
+    "why": "The Cosmopolitan became a pop culture phenomenon in the late 1990s as the signature drink on Sex and the City."
+   },
+   {
+    "q": "Which mythical creature is the official national animal of Scotland?",
+    "a": [
+     "Unicorn",
+     "Dragon",
+     "Phoenix",
+     "Griffin"
+    ],
+    "why": "The unicorn has been a heraldic symbol of Scotland since the 12th century, representing innocence and power."
+   },
+   {
+    "q": "Which European country uses the country code top-level domain '.ch' for its internet domain names?",
+    "a": [
+     "Switzerland",
+     "Chile",
+     "China",
+     "Czech Republic"
+    ],
+    "why": "The domain '.ch' comes from Confoederatio Helvetica, the Latin name for Switzerland."
+   },
+   {
+    "q": "Opened in 1781, Ironbridge, the world's first major bridge made of cast iron, spans which English river?",
+    "a": [
+     "River Severn",
+     "River Thames",
+     "River Mersey",
+     "River Trent"
+    ],
+    "why": "The famous bridge spans the River Severn in Shropshire and gave its name to the surrounding village."
+   },
+   {
+    "q": "What is the anatomical name for the human shinbone, located below the knee?",
+    "a": [
+     "Tibia",
+     "Fibula",
+     "Radius",
+     "Ulna"
+    ],
+    "why": "The tibia is the larger and stronger of the two bones in the lower leg, sitting alongside the fibula."
+   }
+  ],
+  "pop": [
+   {
+    "q": "In Disney's 1994 animated film The Lion King, which actor provided the speaking voice of adult Simba?",
+    "a": [
+     "Matthew Broderick",
+     "Jonathan Taylor Thomas",
+     "James Earl Jones",
+     "Jeremy Irons"
+    ],
+    "why": "Matthew Broderick voiced adult Simba, while Jonathan Taylor Thomas provided the voice for young Simba."
+   },
+   {
+    "q": "In the sitcom Friends, what is the title of Phoebe Buffay's signature song about a bad-smelling feline?",
+    "a": [
+     "Smelly Cat",
+     "Sticky Shoe",
+     "Crusty Dog",
+     "Dirty Kitten"
+    ],
+    "why": "Phoebe regularly performed her beloved comedy song Smelly Cat at Central Perk throughout the series."
+   },
+   {
+    "q": "Which Irish girl group scored a UK Number One hit in 1998 with their debut single 'C'est la Vie'?",
+    "a": [
+     "B*Witched",
+     "The Corrs",
+     "Atomic Kitten",
+     "Eternal"
+    ],
+    "why": "B*Witched topped the UK charts with C'est la Vie in 1998, famous for their double-denim outfits."
+   },
+   {
+    "q": "In the classic BBC school drama Grange Hill, which famous character was played by Todd Carty?",
+    "a": [
+     "Tucker Jenkins",
+     "Zammo McGuire",
+     "Gripper Stebson",
+     "Roland Browning"
+    ],
+    "why": "Todd Carty played Peter 'Tucker' Jenkins, who became so popular he got his own spin-off series, Tucker's Luck."
+   },
+   {
+    "q": "Which debut single gave Girls Aloud the UK Christmas Number One in 2002 after winning Popstars: The Rivals?",
+    "a": [
+     "Sound of the Underground",
+     "Pure and Simple",
+     "Whole Again",
+     "Reach"
+    ],
+    "why": "Sound of the Underground beat rival group One True Voice to take the festive top spot in 2002."
+   }
+  ],
+  "music": [
+   {
+    "q": "Which American boyband famously dressed in all-white outfits in an airport hangar for their 1999 video 'I Want It That Way'?",
+    "a": [
+     "Backstreet Boys",
+     "*NSYNC",
+     "98 Degrees",
+     "Boyz II Men"
+    ],
+    "why": "Backstreet Boys filmed the famous white-outfit video at Los Angeles International Airport in 1999."
+   },
+   {
+    "q": "Which UK girl group featured sisters Natalie and Nicole Appleton alongside Shaznay Lewis and Melanie Blatt?",
+    "a": [
+     "All Saints",
+     "Eternal",
+     "Cleopatra",
+     "Sugababes"
+    ],
+    "why": "All Saints scored huge 90s hits like 'Never Ever' and 'Bootie Call' with this classic four-piece line-up."
+   },
+   {
+    "q": "Which pop group, formed by five runners-up on TV show 'Popstars' in 2001, scored a UK Number 1 with 'Just a Little'?",
+    "a": [
+     "Liberty X",
+     "Hear'Say",
+     "VS",
+     "Triple 8"
+    ],
+    "why": "Liberty X were formed by the five finalists who missed out on joining Hear'Say on Popstars."
+   },
+   {
+    "q": "Which 1997 techno-pop song served as the debut single for Steps, complete with its famous line dance routine?",
+    "a": [
+     "5, 6, 7, 8",
+     "Last Thing on My Mind",
+     "One for Sorrow",
+     "Deeper Shade of Blue"
+    ],
+    "why": "'5, 6, 7, 8' launched Steps into the UK charts in 1997 with an iconic line-dancing video."
+   },
+   {
+    "q": "Which pop-punk band broke The Beatles' record as the youngest band to have a debut album go straight to UK Number 1 in 2004?",
+    "a": [
+     "McFly",
+     "Busted",
+     "Son of Dork",
+     "Lawson"
+    ],
+    "why": "McFly set a Guinness World Record in 2004 when their debut album 'Room on the 3rd Floor' hit Number 1."
+   }
+  ],
+  "mix": [
+   {
+    "q": "Which British boyband topped the UK singles chart in 1999 with the hit single 'Keep On Movin'?",
+    "a": [
+     "5ive",
+     "Westlife",
+     "Boyzone",
+     "Blue"
+    ],
+    "why": "5ive scored their first of three UK number one singles with Keep On Movin' in November 1999."
+   },
+   {
+    "q": "Which fruit is traditionally fermented to produce traditional British cider?",
+    "a": [
+     "Apples",
+     "Pears",
+     "Plums",
+     "Cherries"
+    ],
+    "why": "Traditional cider is made from fermented apple juice, whereas perry is made from pears."
+   },
+   {
+    "q": "Which member of the Spice Girls was famously known by the nickname Posh Spice?",
+    "a": [
+     "Victoria Beckham",
+     "Geri Halliwell",
+     "Emma Bunton",
+     "Melanie C"
+    ],
+    "why": "Victoria Beckham (née Adams) earned the moniker Posh Spice during her time in the iconic 90s pop group."
+   },
+   {
+    "q": "In the hit 90s TV sitcom 'Friends', what is the surname of siblings Monica and Ross?",
+    "a": [
+     "Geller",
+     "Tribbiani",
+     "Bing",
+     "Buffay"
+    ],
+    "why": "Monica and Ross Geller were played by Courteney Cox and David Schwimmer throughout all ten seasons."
+   },
+   {
+    "q": "How many straight sides does a standard geometric hexagon have?",
+    "a": [
+     "Six",
+     "Five",
+     "Eight",
+     "Seven"
+    ],
+    "why": "A hexagon is a six-sided polygon, whereas a pentagon has five sides and an octagon has eight."
+   },
+   {
+    "q": "Which British girl group topped the UK singles chart in 2001 with the smash hit 'Whole Again'?",
+    "a": [
+     "Atomic Kitten",
+     "Sugababes",
+     "All Saints",
+     "Mis-Teeq"
+    ],
+    "why": "Whole Again spent four weeks at number one on the UK singles chart in early 2001."
+   },
+   {
+    "q": "In Pixar's iconic 1995 film 'Toy Story', what is the name of Andy's favourite pull-string cowboy doll?",
+    "a": [
+     "Woody",
+     "Buzz Lightyear",
+     "Rex",
+     "Slinky"
+    ],
+    "why": "Sheriff Woody Pride, voiced by Tom Hanks, is the main protagonist of the beloved franchise."
+   },
+   {
+    "q": "Which primary colour is mixed with yellow to create the secondary colour green?",
+    "a": [
+     "Blue",
+     "Red",
+     "Purple",
+     "Orange"
+    ],
+    "why": "Combining the primary colours blue and yellow creates the secondary colour green."
+   },
+   {
+    "q": "Which 2001 jukebox musical romantic drama film starred Nicole Kidman and Ewan McGregor?",
+    "a": [
+     "Moulin Rouge!",
+     "Chicago",
+     "Rent",
+     "Phantom of the Opera"
+    ],
+    "why": "Moulin Rouge! was directed by Baz Luhrmann and received eight Academy Award nominations."
+   },
+   {
+    "q": "Which Australian pop duo achieved huge international chart success in 1997 with 'Truly Madly Deeply'?",
+    "a": [
+     "Savage Garden",
+     "Roxette",
+     "Crowded House",
+     "Silverchair"
+    ],
+    "why": "Savage Garden, consisting of Darren Hayes and Daniel Jones, topped charts worldwide with the ballad."
+   }
+  ]
+ }
+}
