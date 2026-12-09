@@ -1,0 +1,263 @@
+{
+ "date": "2026-12-10",
+ "quizzes": {
+  "general": [
+   {
+    "q": "Which liqueur, made from blackcurrants, is traditionally mixed with white wine to make a Kir cocktail?",
+    "a": [
+     "Crème de cassis",
+     "Chambord",
+     "Crème de mûre",
+     "Cherry Heering"
+    ],
+    "why": "Crème de cassis is a sweet dark red liqueur made from blackcurrants, originating in Burgundy."
+   },
+   {
+    "q": "Which part of the human eye expands and contracts to control the amount of light reaching the retina?",
+    "a": [
+     "Iris",
+     "Cornea",
+     "Lens",
+     "Sclera"
+    ],
+    "why": "The iris is the coloured part of the eye that adjusts the size of the pupil to regulate light."
+   },
+   {
+    "q": "In tennis, what term is used for a score of 40–40 in a game?",
+    "a": [
+     "Deuce",
+     "Advantage",
+     "Love",
+     "Break point"
+    ],
+    "why": "The term deuce comes from the French phrase 'deux jeux', meaning two points are needed to win."
+   },
+   {
+    "q": "Which moon of Saturn is famous for having a dense atmosphere and liquid methane lakes?",
+    "a": [
+     "Titan",
+     "Enceladus",
+     "Europa",
+     "Ganymede"
+    ],
+    "why": "Titan is the second-largest moon in the solar system and the only moon known to have a dense atmosphere."
+   },
+   {
+    "q": "In 1994, which rail tunnel beneath the English Channel officially opened, connecting the UK and France?",
+    "a": [
+     "Channel Tunnel",
+     "Eurostar Tunnel",
+     "Severn Tunnel",
+     "Thames Tunnel"
+    ],
+    "why": "The Channel Tunnel officially opened in May 1994, enabling direct rail travel between Britain and France."
+   }
+  ],
+  "pop": [
+   {
+    "q": "Which 1990s UK pop group scored a hit in 1997 with '5, 6, 7, 8' and had their own signature line dance?",
+    "a": [
+     "Steps",
+     "Vengaboys",
+     "S Club 7",
+     "Deuce"
+    ],
+    "why": "Steps became household names after their country-pop debut led to a nationwide line-dancing craze."
+   },
+   {
+    "q": "In the 1990s sitcom Sabrina the Teenage Witch, what are the first names of Sabrina's two magical aunts who live with her?",
+    "a": [
+     "Hilda and Zelda",
+     "Helga and Freya",
+     "Hilda and Tabitha",
+     "Zelda and Samantha"
+    ],
+    "why": "Aunt Hilda and Aunt Zelda guided Sabrina through her teenage years and witch training in Westbridge."
+   },
+   {
+    "q": "In the 1999 rom-com Notting Hill, what type of shop does Hugh Grant's character, William Thacker, own?",
+    "a": [
+     "Travel bookshop",
+     "Antique shop",
+     "Florist shop",
+     "Record store"
+    ],
+    "why": "William runs The Travel Book Co. in Notting Hill, where he famously meets American superstar Anna Scott."
+   },
+   {
+    "q": "Which pop group, formed from the runners-up of Popstars in 2001, scored a UK Number One hit with 'Just a Little'?",
+    "a": [
+     "Liberty X",
+     "Hear'Say",
+     "S Club 7",
+     "Atomic Kitten"
+    ],
+    "why": "Liberty X consisted of the five contestants who missed out on Hear'Say, going on to enjoy major chart success."
+   },
+   {
+    "q": "In Disney's 1995 animated film Pocahontas, what kind of animal is Meeko, Pocahontas's mischievous sidekick?",
+    "a": [
+     "Raccoon",
+     "Hummingbird",
+     "Pug",
+     "Chipmunk"
+    ],
+    "why": "Meeko is the food-loving raccoon who gets into constant scrapes with Governor Ratcliffe's pug, Percy."
+   }
+  ],
+  "music": [
+   {
+    "q": "Which UK boyband scored a Number 1 single in 1999 with the pop anthem 'Keep On Movin''?",
+    "a": [
+     "Five",
+     "Westlife",
+     "A1",
+     "Boyzone"
+    ],
+    "why": "Five achieved their first ever UK Number 1 single with 'Keep On Movin'' in November 1999."
+   },
+   {
+    "q": "Which 1999 album by Destiny's Child featured the hit singles 'Bills, Bills, Bills' and 'Say My Name'?",
+    "a": [
+     "The Writing's on the Wall",
+     "Survivor",
+     "Destiny's Child",
+     "Destiny Fulfilled"
+    ],
+    "why": "'The Writing's on the Wall' launched Destiny's Child into global stardom in 1999."
+   },
+   {
+    "q": "Which S Club 7 hit single served as the theme tune for their debut CBBC television series 'Miami 7'?",
+    "a": [
+     "Bring It All Back",
+     "S Club Party",
+     "Reach",
+     "Two in a Million"
+    ],
+    "why": "'Bring It All Back' served as the show's theme song and became the group's debut UK Number 1 single."
+   },
+   {
+    "q": "Which Spice Girl collaborated with True Steppers and Dane Bowers on the 2000 hit single 'Out of Your Mind'?",
+    "a": [
+     "Victoria Beckham",
+     "Mel B",
+     "Mel C",
+     "Emma Bunton"
+    ],
+    "why": "Victoria Beckham teamed up with garage act True Steppers for her hit solo track in August 2000."
+   },
+   {
+    "q": "Which 1999 Backstreet Boys studio album featured the hit singles 'I Want It That Way' and 'Larger Than Life'?",
+    "a": [
+     "Millennium",
+     "Backstreet's Back",
+     "Black & Blue",
+     "Never Gone"
+    ],
+    "why": "'Millennium' became one of the best-selling pop albums of all time following its release in 1999."
+   }
+  ],
+  "mix": [
+   {
+    "q": "Which British CBBC teen drama series set in Newcastle famously launched the careers of Ant and Dec?",
+    "a": [
+     "Byker Grove",
+     "Grange Hill",
+     "Press Gang",
+     "Bernard's Watch"
+    ],
+    "why": "Byker Grove ran from 1989 to 2006 and launched PJ & Duncan (Ant & Dec) into stardom."
+   },
+   {
+    "q": "Which organ in the human body is primarily responsible for pumping blood through the circulatory system?",
+    "a": [
+     "Heart",
+     "Lungs",
+     "Liver",
+     "Kidney"
+    ],
+    "why": "The heart pumps blood through the body's circulatory system to supply oxygen to tissues."
+   },
+   {
+    "q": "Which American pop singer released the hit single 'Genie in a Bottle' in 1999?",
+    "a": [
+     "Christina Aguilera",
+     "Mandy Moore",
+     "Jessica Simpson",
+     "Jennifer Lopez"
+    ],
+    "why": "'Genie in a Bottle' was Christina Aguilera's breakout hit from her self-titled 1999 debut album."
+   },
+   {
+    "q": "Which city is the official capital city of France?",
+    "a": [
+     "Paris",
+     "Lyon",
+     "Marseille",
+     "Nice"
+    ],
+    "why": "Paris is the capital and most populous city of France."
+   },
+   {
+    "q": "In geography, which ocean is the largest and deepest on Earth?",
+    "a": [
+     "Pacific Ocean",
+     "Atlantic Ocean",
+     "Indian Ocean",
+     "Arctic Ocean"
+    ],
+    "why": "The Pacific Ocean covers over 30% of Earth's surface, making it the largest ocean."
+   },
+   {
+    "q": "Which Australian soap opera featured Kylie Minogue and Jason Donovan playing Charlene and Scott?",
+    "a": [
+     "Neighbours",
+     "Home and Away",
+     "Heartbreak High",
+     "Blue Heelers"
+    ],
+    "why": "Kylie Minogue and Jason Donovan played Scott and Charlene in Neighbours in the late 1980s."
+   },
+   {
+    "q": "Which chemical element has the symbol 'Na' on the periodic table?",
+    "a": [
+     "Sodium",
+     "Nitrogen",
+     "Neon",
+     "Nickel"
+    ],
+    "why": "'Na' comes from Natrium, the Latin word for sodium."
+   },
+   {
+    "q": "Which 1998 romantic comedy film starred Adam Sandler and Drew Barrymore as a wedding singer and a waitress?",
+    "a": [
+     "The Wedding Singer",
+     "50 First Dates",
+     "Never Been Kissed",
+     "Drive Me Crazy"
+    ],
+    "why": "The Wedding Singer was a huge box-office success set in the 1980s."
+   },
+   {
+    "q": "Which cheese is traditionally used alongside basil, garlic and pine nuts to make green pesto?",
+    "a": [
+     "Parmesan cheese",
+     "Cheddar cheese",
+     "Mozzarella",
+     "Ricotta"
+    ],
+    "why": "Traditional Pesto alla Genovese uses Parmesan (or Pecorino), basil, pine nuts, garlic, and oil."
+   },
+   {
+    "q": "Which American R&B girl group scored a massive international hit in 1999 with the single 'No Scrubs'?",
+    "a": [
+     "TLC",
+     "En Vogue",
+     "SWV",
+     "Destiny's Child"
+    ],
+    "why": "TLC's 'No Scrubs' was the lead single from their hit 1999 album FanMail."
+   }
+  ]
+ }
+}
