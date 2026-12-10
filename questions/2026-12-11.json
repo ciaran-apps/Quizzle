@@ -1,0 +1,263 @@
+{
+ "date": "2026-12-11",
+ "quizzes": {
+  "general": [
+   {
+    "q": "Which English queen ruled for just nine days in July 1553 before being deposed?",
+    "a": [
+     "Lady Jane Grey",
+     "Mary I",
+     "Catherine of Aragon",
+     "Queen Anne"
+    ],
+    "why": "Lady Jane Grey was proclaimed queen after Edward VI died, but was overthrown just nine days later by Mary I."
+   },
+   {
+    "q": "Which English football team won a historic Treble in 1999, winning the Premier League, FA Cup, and Champions League?",
+    "a": [
+     "Manchester United",
+     "Arsenal",
+     "Liverpool",
+     "Chelsea"
+    ],
+    "why": "Manchester United secured the famous Treble in May 1999 with a dramatic late victory over Bayern Munich."
+   },
+   {
+    "q": "Which classic Italian dessert, made with sweetened cream thickened with gelatin, translates into English as 'cooked cream'?",
+    "a": [
+     "Panna cotta",
+     "Tiramisu",
+     "Zabaglione",
+     "Semifreddo"
+    ],
+    "why": "Panna cotta is an Italian dessert made of sweetened cream thickened with gelatin and moulded."
+   },
+   {
+    "q": "Which Scottish scientist discovered the world's first effective antibiotic, penicillin, in 1928?",
+    "a": [
+     "Alexander Fleming",
+     "Edward Jenner",
+     "Louis Pasteur",
+     "Joseph Lister"
+    ],
+    "why": "Alexander Fleming discovered penicillin at St Mary's Hospital, London, revolutionary for modern medicine."
+   },
+   {
+    "q": "What is the linguistic term for a word or phrase that reads the same backwards as forwards, such as 'racecar'?",
+    "a": [
+     "Palindrome",
+     "Anagram",
+     "Acronym",
+     "Portmanteau"
+    ],
+    "why": "A palindrome is a word or phrase that reads identically forwards and backwards, such as 'madam' or 'kayak'."
+   }
+  ],
+  "pop": [
+   {
+    "q": "Which popular UK teen magazine was famous for its agony aunt column 'Dear Cathy'?",
+    "a": [
+     "Just Seventeen",
+     "Smash Hits",
+     "Bliss",
+     "Sugar"
+    ],
+    "why": "Dear Cathy offered trusted advice to UK teenagers throughout the 1980s and 90s in Just Seventeen."
+   },
+   {
+    "q": "Which UK boyband, formed in 2000, featured members Duncan James, Lee Ryan, Simon Webbe, and Antony Costa?",
+    "a": [
+     "Blue",
+     "A1",
+     "Damage",
+     "Another Level"
+    ],
+    "why": "Blue enjoyed massive success in the early 2000s with hit singles like All Rise and Too Close."
+   },
+   {
+    "q": "In Disney's 1992 animated film Aladdin, what is the name of Princess Jasmine's loyal pet tiger?",
+    "a": [
+     "Rajah",
+     "Abu",
+     "Iago",
+     "Shere Khan"
+    ],
+    "why": "Rajah is Jasmine's protective pet tiger who lives alongside her in the palace of Agrabah."
+   },
+   {
+    "q": "In the classic BBC school drama Grange Hill, which strict teacher was famous for secretly wearing a toupee?",
+    "a": [
+     "Mr Bronson",
+     "Mr Robson",
+     "Mr Griffiths",
+     "Mr Baxter"
+    ],
+    "why": "Mr Bronson's toupee was one of Grange Hill's most iconic running gags throughout the late 1980s and 90s."
+   },
+   {
+    "q": "Set in California, which hit 2000s teen drama series starred Ben McKenzie as troubled teen Ryan Atwood?",
+    "a": [
+     "The O.C.",
+     "One Tree Hill",
+     "Everwood",
+     "Roswell"
+    ],
+    "why": "The O.C. premiered in 2003 and became a huge pop culture phenomenon with its drama and soundtrack."
+   }
+  ],
+  "music": [
+   {
+    "q": "In the music video for *NSYNC's 2000 hit 'Bye Bye Bye', the band members are depicted as what?",
+    "a": [
+     "Puppets on strings",
+     "Action figures",
+     "Museum statues",
+     "Comic book heroes"
+    ],
+    "why": "The famous video features the band members as marionettes on strings controlled by an evil puppeteer."
+   },
+   {
+    "q": "Which single gave the Spice Girls their very first UK Christmas Number 1 in December 1996?",
+    "a": [
+     "2 Become 1",
+     "Too Much",
+     "Goodbye",
+     "Mama"
+    ],
+    "why": "'2 Become 1' was the first of three consecutive UK Christmas Number 1s achieved by the group."
+   },
+   {
+    "q": "Which pop boyband featured members Ben Adams, Christian Ingebrigtsen, Mark Read, and Paul Marazzi?",
+    "a": [
+     "A1",
+     "911",
+     "Another Level",
+     "Northern Line"
+    ],
+    "why": "A1 formed in 1998 and scored UK Number 1 singles with covers like 'Take On Me'."
+   },
+   {
+    "q": "Who joined Atomic Kitten in 2001 to replace departing member Kerry Katona?",
+    "a": [
+     "Jenny Frost",
+     "Liz McClarnon",
+     "Natasha Hamilton",
+     "Michelle Heaton"
+    ],
+    "why": "Jenny Frost joined the group in 2001 just before 'Whole Again' hit Number 1 in the UK."
+   },
+   {
+    "q": "Which Dutch Eurodance group scored UK Number 1 hits with 'Boom, Boom, Boom, Boom!!' and 'We're Going to Ibiza!'?",
+    "a": [
+     "Vengaboys",
+     "Aqua",
+     "2 Unlimited",
+     "Eiffel 65"
+    ],
+    "why": "The Vengaboys dominated UK party charts in 1999 with their hugely popular Eurodance singles."
+   }
+  ],
+  "mix": [
+   {
+    "q": "In the 2000 film 'Coyote Ugly', which song by LeAnn Rimes featured prominently on the soundtrack?",
+    "a": [
+     "Can't Fight the Moonlight",
+     "How Do I Live",
+     "I Need You",
+     "Life Goes On"
+    ],
+    "why": "Can't Fight the Moonlight topped the UK singles chart in November 2000."
+   },
+   {
+    "q": "What is the chemical symbol for the element Silver on the periodic table?",
+    "a": [
+     "Ag",
+     "Si",
+     "Sv",
+     "Sl"
+    ],
+    "why": "Ag comes from argentum, the Latin word for silver."
+   },
+   {
+    "q": "Which Irish boyband topped the UK singles chart in 1996 with their cover of 'Words'?",
+    "a": [
+     "Boyzone",
+     "Westlife",
+     "OTT",
+     "Boyz II Men"
+    ],
+    "why": "Words was Boyzone's very first UK number one single."
+   },
+   {
+    "q": "Which city serves as the official capital of New Zealand?",
+    "a": [
+     "Wellington",
+     "Auckland",
+     "Christchurch",
+     "Dunedin"
+    ],
+    "why": "Wellington replaced Auckland as the capital city of New Zealand in 1865."
+   },
+   {
+    "q": "In the 1990s CBBC drama 'The Demon Headmaster', what did the Headmaster remove to hypnotise pupils?",
+    "a": [
+     "His green spectacles",
+     "His gold watch",
+     "His silver ring",
+     "His black gloves"
+    ],
+    "why": "Removing his dark green glasses revealed his terrifying hypnotising eyes."
+   },
+   {
+    "q": "Which nuts are traditionally ground with sugar to create marzipan?",
+    "a": [
+     "Almonds",
+     "Walnuts",
+     "Hazelnuts",
+     "Cashews"
+    ],
+    "why": "Marzipan is a sweet paste traditionally made from ground almonds and sugar."
+   },
+   {
+    "q": "Which pop group scored their first UK number one single in June 1999 with 'Bring It All Back'?",
+    "a": [
+     "S Club 7",
+     "Honeyz",
+     "B*Witched",
+     "Atomic Kitten"
+    ],
+    "why": "Bring It All Back was the debut single from S Club 7 and went straight to number one."
+   },
+   {
+    "q": "Which English monarch was the daughter of King Henry VIII and Anne Boleyn?",
+    "a": [
+     "Elizabeth I",
+     "Mary I",
+     "Victoria",
+     "Queen Anne"
+    ],
+    "why": "Elizabeth I ruled England for 44 years from 1558 until 1603."
+   },
+   {
+    "q": "In the 1996 movie 'Romeo + Juliet', who starred alongside Leonardo DiCaprio as Juliet?",
+    "a": [
+     "Claire Danes",
+     "Winona Ryder",
+     "Reese Witherspoon",
+     "Christina Ricci"
+    ],
+    "why": "Claire Danes played Juliet Capulet in Baz Luhrmann's hit adaptation."
+   },
+   {
+    "q": "What is the human body's largest internal organ?",
+    "a": [
+     "Liver",
+     "Brain",
+     "Lung",
+     "Kidney"
+    ],
+    "why": "The liver is the largest internal organ, weighing around 1.5 kilograms."
+   }
+  ]
+ }
+}
