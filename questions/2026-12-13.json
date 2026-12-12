@@ -1,0 +1,263 @@
+{
+ "date": "2026-12-13",
+ "quizzes": {
+  "general": [
+   {
+    "q": "Which European capital city features the historic Charles Bridge crossing the Vltava River?",
+    "a": [
+     "Prague",
+     "Budapest",
+     "Vienna",
+     "Bratislava"
+    ],
+    "why": "Charles Bridge was commissioned by King Charles IV in 1357 and is lined with 30 baroque statues."
+   },
+   {
+    "q": "Which Italian sparkling wine is traditionally produced in the Veneto and Friuli Venezia Giulia regions?",
+    "a": [
+     "Prosecco",
+     "Cava",
+     "Franciacorta",
+     "Asti"
+    ],
+    "why": "Prosecco is made mainly from Glera grapes, unlike Champagne which uses Chardonnay and Pinot Noir."
+   },
+   {
+    "q": "Which planet is the hottest in our solar system, with surface temperatures regularly exceeding 450°C?",
+    "a": [
+     "Venus",
+     "Mercury",
+     "Mars",
+     "Jupiter"
+    ],
+    "why": "Venus's thick carbon dioxide atmosphere traps heat in an extreme greenhouse effect, making it hotter than Mercury."
+   },
+   {
+    "q": "Weighing roughly 1.5 kilograms, what is the largest internal organ in the human body?",
+    "a": [
+     "Liver",
+     "Brain",
+     "Pancreas",
+     "Spleen"
+    ],
+    "why": "The liver performs over 500 vital functions, including filtering blood and breaking down fats."
+   },
+   {
+    "q": "Which flightless bird native to New Zealand lays the largest egg in proportion to its body size?",
+    "a": [
+     "Kiwi",
+     "Kakapo",
+     "Penguin",
+     "Emu"
+    ],
+    "why": "A kiwi egg can weigh up to 20 per cent of the mother's body weight before it is laid."
+   }
+  ],
+  "pop": [
+   {
+    "q": "In the American boyband the Backstreet Boys, who was the youngest member of the group?",
+    "a": [
+     "Nick Carter",
+     "AJ McLean",
+     "Brian Littrell",
+     "Howie Dorough"
+    ],
+    "why": "Nick Carter was just 13 years old when the Backstreet Boys originally formed in 1993."
+   },
+   {
+    "q": "Which puppet with a green mohawk co-presented the CBBC Broom Cupboard alongside Andi Peters?",
+    "a": [
+     "Edd the Duck",
+     "Gordon the Gopher",
+     "Gilbert the Alien",
+     "Rasta Mouse"
+    ],
+    "why": "Edd the Duck made his debut in 1988 and became famous for his punk green hair and squeaky voice."
+   },
+   {
+    "q": "In the sitcom Friends, what is the name of Joey Tribbiani's beloved bedtime toy penguin?",
+    "a": [
+     "Hugsy",
+     "Waddles",
+     "Pip",
+     "Pingu"
+    ],
+    "why": "Hugsy is Joey's favourite bedtime penguin pal, whom he notoriously refused to share with Emma."
+   },
+   {
+    "q": "Which 1990s toy line featured miniature plastic dolls living inside pocket-sized, fold-out compact cases?",
+    "a": [
+     "Polly Pocket",
+     "Betty Spaghetty",
+     "Sweet Secrets",
+     "Puppy in My Pocket"
+    ],
+    "why": "Created in 1989, Polly Pocket compacts became one of the defining girls' toy crazes of the 1990s."
+   },
+   {
+    "q": "In the 2001 rom-com Bridget Jones's Diary, what is the name of Hugh Grant's roguish publishing boss?",
+    "a": [
+     "Daniel Cleaver",
+     "Mark Darcy",
+     "Will Freeman",
+     "Charles Thorne"
+    ],
+    "why": "Hugh Grant played the smooth-talking Daniel Cleaver, the love rival to Colin Firth's Mark Darcy."
+   }
+  ],
+  "music": [
+   {
+    "q": "Which Take That member sang lead vocals on their 1995 UK Number 1 single 'Never Forget'?",
+    "a": [
+     "Howard Donald",
+     "Gary Barlow",
+     "Mark Owen",
+     "Jason Orange"
+    ],
+    "why": "Howard Donald sang the lead vocal on the 1995 anthem, with Gary Barlow providing backing vocals."
+   },
+   {
+    "q": "What was the title of the Spice Girls' smash-hit second studio album, released in November 1997?",
+    "a": [
+     "Spiceworld",
+     "Spice Up Your Life",
+     "Forever",
+     "Spice Power"
+    ],
+    "why": "Released alongside their feature film, 'Spiceworld' topped charts worldwide and spawned three UK Number 1 hits."
+   },
+   {
+    "q": "What did the stage nickname 'H' stand for in the late 90s pop group Steps?",
+    "a": [
+     "Hyperactive",
+     "Happy",
+     "Honest",
+     "Hopeful"
+    ],
+    "why": "Ian 'H' Watkins received the nickname from friends and family because of his high-energy, bouncy personality."
+   },
+   {
+    "q": "Alongside Ronan Keating, which member was the co-lead vocalist of Irish boyband Boyzone?",
+    "a": [
+     "Stephen Gately",
+     "Keith Duffy",
+     "Mikey Graham",
+     "Shane Lynch"
+    ],
+    "why": "Stephen Gately shared lead vocals on many of Boyzone's biggest hits, including 'No Matter What'."
+   },
+   {
+    "q": "Which fabric did Irish girl group B*Witched famously wear head-to-toe in their 1990s music videos?",
+    "a": [
+     "Denim",
+     "Leather",
+     "Tartan",
+     "Velvet"
+    ],
+    "why": "B*Witched became famous for their signature double-denim look in videos for hits like 'C'est la Vie'."
+   }
+  ],
+  "mix": [
+   {
+    "q": "Which British R&B boyband topped the UK singles chart in 1998 with their cover of 'Freak Me'?",
+    "a": [
+     "Another Level",
+     "Damage",
+     "MN8",
+     "Blue"
+    ],
+    "why": "Another Level scored their only UK number one single with their smooth 1998 cover of 'Freak Me'."
+   },
+   {
+    "q": "What is the capital city of Portugal?",
+    "a": [
+     "Lisbon",
+     "Porto",
+     "Faro",
+     "Coimbra"
+    ],
+    "why": "Lisbon is Portugal's coastal capital, renowned for its historic yellow trams and pastel de nata tarts."
+   },
+   {
+    "q": "Which member of the Spice Girls released the solo single 'Look at Me' in May 1999?",
+    "a": [
+     "Geri Halliwell",
+     "Mel C",
+     "Emma Bunton",
+     "Mel B"
+    ],
+    "why": "Geri Halliwell launched her solo music career with 'Look at Me', reaching number two on the UK chart."
+   },
+   {
+    "q": "What is the hardest naturally occurring substance found on Earth?",
+    "a": [
+     "Diamond",
+     "Quartz",
+     "Topaz",
+     "Corundum"
+    ],
+    "why": "Composed of tightly bonded carbon atoms, diamond scores a maximum 10 on the Mohs hardness scale."
+   },
+   {
+    "q": "In the 1990s Nickelodeon series 'Clarissa Explains It All', what type of pet was Elvis?",
+    "a": [
+     "An alligator",
+     "A turtle",
+     "An iguana",
+     "A ferret"
+    ],
+    "why": "Clarissa kept an alligator named Elvis in a sandbox enclosure inside her colourful bedroom."
+   },
+   {
+    "q": "Which variety of bean is traditionally used to make classic British baked beans?",
+    "a": [
+     "Haricot bean",
+     "Kidney bean",
+     "Black turtle bean",
+     "Pinto bean"
+    ],
+    "why": "Canned baked beans in the UK are made with haricot beans, also commonly known as navy beans."
+   },
+   {
+    "q": "Which member of Westlife announced he was leaving the boyband in March 2004?",
+    "a": [
+     "Brian McFadden",
+     "Nicky Byrne",
+     "Kian Egan",
+     "Mark Feehily"
+    ],
+    "why": "Brian McFadden left Westlife in 2004 to spend time with family and launch his solo music career."
+   },
+   {
+    "q": "Which ancient defensive wall was built across northern England by the Romans from AD 122?",
+    "a": [
+     "Hadrian's Wall",
+     "Antonine Wall",
+     "Offa's Dyke",
+     "Aurelian Wall"
+    ],
+    "why": "Ordered by Emperor Hadrian, the stone wall stretched roughly 73 miles from coast to coast."
+   },
+   {
+    "q": "In the 1999 film 'Notting Hill', what kind of shop is owned by Hugh Grant's character, William?",
+    "a": [
+     "Travel bookshop",
+     "Record store",
+     "Antique shop",
+     "Florist"
+    ],
+    "why": "William Thacker runs The Travel Book Co. in Notting Hill, where he meets film star Anna Scott."
+   },
+   {
+    "q": "What is the common name for a baby kangaroo?",
+    "a": [
+     "Joey",
+     "Calf",
+     "Pup",
+     "Cub"
+    ],
+    "why": "Baby kangaroos are called joeys and develop safely inside their mother's pouch after birth."
+   }
+  ]
+ }
+}
