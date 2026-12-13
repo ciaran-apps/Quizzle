@@ -1,0 +1,263 @@
+{
+ "date": "2026-12-14",
+ "quizzes": {
+  "general": [
+   {
+    "q": "Which pasta shape takes its name from the Italian word for 'little worms'?",
+    "a": [
+     "Vermicelli",
+     "Spaghetti",
+     "Tagliatelle",
+     "Farfalle"
+    ],
+    "why": "Vermicelli translates literally to 'little worms' in Italian, owing to its slender, worm-like shape!"
+   },
+   {
+    "q": "In 1996, Dolly the sheep became the first mammal cloned from an adult cell in which country?",
+    "a": [
+     "Scotland",
+     "England",
+     "Wales",
+     "United States"
+    ],
+    "why": "Dolly was cloned at the Roslin Institute near Edinburgh and named after country icon Dolly Parton."
+   },
+   {
+    "q": "Which scale is used to measure the scratch resistance and hardness of minerals?",
+    "a": [
+     "Mohs scale",
+     "Beaufort scale",
+     "Richter scale",
+     "Scoville scale"
+    ],
+    "why": "Friedrich Mohs created the scale in 1812, ranking minerals from soft talc at 1 to diamond at 10."
+   },
+   {
+    "q": "Which is the only species of deer where both males and females typically grow antlers?",
+    "a": [
+     "Reindeer",
+     "Red deer",
+     "Roe deer",
+     "Fallow deer"
+    ],
+    "why": "Both male and female reindeer grow antlers, which females keep through winter to forage for food."
+   },
+   {
+    "q": "What term describes a word that phonetically imitates or resembles the sound it describes?",
+    "a": [
+     "Onomatopoeia",
+     "Oxymoron",
+     "Hyperbole",
+     "Alliteration"
+    ],
+    "why": "Words like 'buzz', 'hiss', and 'pop' are onomatopoeic because they mimic the very sound they make!"
+   }
+  ],
+  "pop": [
+   {
+    "q": "Which 1990s UK boyband consisted of members Lee Brennan, Jimmy Constable, and Spike Dawbarn?",
+    "a": [
+     "911",
+     "Damage",
+     "A1",
+     "Another Level"
+    ],
+    "why": "911 formed in 1995 and scored ten consecutive UK top ten hits, including the 1999 chart-topper 'A Little Bit More'."
+   },
+   {
+    "q": "Which gunge-filled obstacle course game was a regular Saturday-morning fixture on Live & Kicking?",
+    "a": [
+     "Run the Risk",
+     "Double Dare",
+     "Get Your Own Back",
+     "Fun House"
+    ],
+    "why": "Hosted by Peter Simon and Bobby Davro among others, teams competed in messy physical challenges to avoid the gunge."
+   },
+   {
+    "q": "In the supernatural drama series Buffy the Vampire Slayer, what is the name of the town built over the Hellmouth?",
+    "a": [
+     "Sunnydale",
+     "Capeside",
+     "Mystic Falls",
+     "Neptune"
+    ],
+    "why": "Buffy Summers moved to the sunny fictional California town of Sunnydale in 1997 to battle vampires and demons."
+   },
+   {
+    "q": "Who won the second series of UK Big Brother in 2001, later going on to present SMTV Live?",
+    "a": [
+     "Brian Dowling",
+     "Craig Phillips",
+     "Kate Lawler",
+     "Cameron Stout"
+    ],
+    "why": "After winning Big Brother with 58% of the public vote, Brian replaced Ant & Dec as co-host of SMTV Live in 2002."
+   },
+   {
+    "q": "In the 1999 teen rom-com She's All That, which high school art student undergoes an iconic makeover?",
+    "a": [
+     "Laney Boggs",
+     "Kat Stratford",
+     "Bianca Piper",
+     "Taylor Vaughan"
+    ],
+    "why": "Rachael Leigh Cook played Laney Boggs, who is transformed after popular jock Zack Siler accepts a bet to date her."
+   }
+  ],
+  "music": [
+   {
+    "q": "Edele and Keavy Lynch of Irish girl group B*Witched are the twin sisters of which Boyzone member?",
+    "a": [
+     "Shane Lynch",
+     "Keith Duffy",
+     "Ronan Keating",
+     "Mikey Graham"
+    ],
+    "why": "Shane Lynch is the older brother of B*Witched pop twins Edele and Keavy."
+   },
+   {
+    "q": "Which member of East 17 wrote the group's 1994 Christmas Number 1 ballad 'Stay Another Day'?",
+    "a": [
+     "Tony Mortimer",
+     "Brian Harvey",
+     "Terry Coldwell",
+     "John Hendy"
+    ],
+    "why": "Tony Mortimer penned the festive classic in memory of his brother Ollie."
+   },
+   {
+    "q": "Which 1998 Boyzone smash hit was written by Andrew Lloyd Webber and Jim Steinman for a West End musical?",
+    "a": [
+     "No Matter What",
+     "Love Me for a Reason",
+     "Picture of You",
+     "A Different Beat"
+    ],
+    "why": "The song featured in the musical Whistle Down the Wind and sold over a million UK copies."
+   },
+   {
+    "q": "Which 1993 smash hit became Take That's first ever UK Number 1 single, famous for its black-and-white video?",
+    "a": [
+     "Pray",
+     "Relight My Fire",
+     "Could It Be Magic",
+     "It Only Takes a Minute"
+    ],
+    "why": "Pray hit the top spot in August 1993, kicking off a run of four consecutive UK Number 1s."
+   },
+   {
+    "q": "Which member of S Club 7 took the lead vocals on their 2000 Children in Need ballad 'Never Had a Dream Come True'?",
+    "a": [
+     "Jo O'Meara",
+     "Rachel Stevens",
+     "Tina Barrett",
+     "Hannah Spearritt"
+    ],
+    "why": "Jo O'Meara was the powerhouse voice behind the group's biggest emotional ballads."
+   }
+  ],
+  "mix": [
+   {
+    "q": "Which Backstreet Boys hit features the group dancing in an airport hangar in its iconic 1999 video?",
+    "a": [
+     "I Want It That Way",
+     "Larger Than Life",
+     "As Long As You Love Me",
+     "Quit Playing Games"
+    ],
+    "why": "The video for the 1999 UK number one was filmed at Los Angeles International Airport!"
+   },
+   {
+    "q": "What is the only mammal capable of true, sustained powered flight?",
+    "a": [
+     "Bat",
+     "Flying squirrel",
+     "Sugar glider",
+     "Flying lemur"
+    ],
+    "why": "Bats are the only mammals capable of sustained flapping flight rather than just gliding!"
+   },
+   {
+    "q": "In the 1990s animated series 'Rugrats', what is the name of Tommy Pickles' pet dog?",
+    "a": [
+     "Spike",
+     "Rex",
+     "Buster",
+     "Barky"
+    ],
+    "why": "Spike is Tommy's loyal and scruffy family dog who always looks out for the babies!"
+   },
+   {
+    "q": "Which UK garage-pop trio featured Alesha Dixon alongside Su-Elise Nash and Sabrina Washington?",
+    "a": [
+     "Mis-Teeq",
+     "Eternal",
+     "Cleopatra",
+     "Solid HarmoniE"
+    ],
+    "why": "Mis-Teeq had huge UK chart success in the early 2000s with hits like 'Scandalous'!"
+   },
+   {
+    "q": "Which spirit forms the primary base of a traditional Mojito cocktail?",
+    "a": [
+     "White rum",
+     "Vodka",
+     "Gin",
+     "Tequila"
+    ],
+    "why": "A classic Cuban mojito blends white rum with fresh lime juice, sugar, mint, and soda!"
+   },
+   {
+    "q": "In the 1995 teen film 'Clueless', what is the first name of Cher Horowitz's stylish best friend?",
+    "a": [
+     "Dionne",
+     "Amber",
+     "Tai",
+     "Summer"
+    ],
+    "why": "Dionne Davenport, played by Stacey Dash, is Cher's equally wealthy and fashion-obsessed pal!"
+   },
+   {
+    "q": "Which English king was famously defeated at the Battle of Hastings in October 1066?",
+    "a": [
+     "Harold Godwinson",
+     "Edward the Confessor",
+     "William the Conqueror",
+     "Henry I"
+    ],
+    "why": "King Harold was struck down at Senlac Hill, leading to the coronation of William the Conqueror!"
+   },
+   {
+    "q": "Which British boyband scored breakout hits in 2001 with 'All Rise' and 'Too Close'?",
+    "a": [
+     "Blue",
+     "Damage",
+     "A1",
+     "5ive"
+    ],
+    "why": "Blue, consisting of Antony, Duncan, Lee, and Simon, scored huge hits across the early 2000s!"
+   },
+   {
+    "q": "How many permanent teeth does a typical adult human have, including all wisdom teeth?",
+    "a": [
+     "32",
+     "28",
+     "30",
+     "36"
+    ],
+    "why": "A full adult set includes 8 incisors, 4 canines, 8 premolars, and 12 molars (with wisdom teeth)!"
+   },
+   {
+    "q": "Who was the original eccentric presenter of the UK 1990s game show 'The Crystal Maze'?",
+    "a": [
+     "Richard O'Brien",
+     "Ed Tudor-Pole",
+     "Craig Charles",
+     "Richard Madeley"
+    ],
+    "why": "Richard O'Brien hosted the show from 1990 to 1993, famously guiding teams with his harmonica!"
+   }
+  ]
+ }
+}
