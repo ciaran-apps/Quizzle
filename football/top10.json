@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-15",
  "clubs": [
   {
    "key": "manutd",
@@ -165,7 +165,7 @@
      "name": "Marcus Rashford",
      "first": "Marcus",
      "last": "Rashford",
-     "value": 293,
+     "value": 294,
      "active": true
     }
    ]
@@ -326,7 +326,7 @@
      "name": "Alisson Becker",
      "first": "Alisson Ramsés",
      "last": "Becker",
-     "value": 269,
+     "value": 270,
      "active": true
     },
     {
@@ -574,7 +574,7 @@
      "name": "Cole Palmer",
      "first": "Cole",
      "last": "Palmer",
-     "value": 50,
+     "value": 51,
      "active": true
     },
     {
@@ -695,7 +695,7 @@
      "name": "Erling Haaland",
      "first": "Erling",
      "last": "Haaland",
-     "value": 124,
+     "value": 125,
      "active": true
     },
     {
