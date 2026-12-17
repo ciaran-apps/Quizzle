@@ -1,0 +1,263 @@
+{
+ "date": "2026-12-17",
+ "quizzes": {
+  "general": [
+   {
+    "q": "Which citrus fruit provides the distinctive flavouring in traditional Earl Grey tea?",
+    "a": [
+     "Bergamot",
+     "Seville orange",
+     "Yuzu",
+     "Grapefruit"
+    ],
+    "why": "Oil extracted from the rind of the bergamot orange gives Earl Grey its signature floral aroma."
+   },
+   {
+    "q": "Which British computer scientist invented the World Wide Web in 1989 while at CERN?",
+    "a": [
+     "Tim Berners-Lee",
+     "Alan Turing",
+     "Charles Babbage",
+     "Tommy Flowers"
+    ],
+    "why": "Tim Berners-Lee proposed the system in 1989 to help researchers share information across CERN."
+   },
+   {
+    "q": "Which is the highest mountain peak in the British Isles, standing at 1,345 metres?",
+    "a": [
+     "Ben Nevis",
+     "Snowdon",
+     "Scafell Pike",
+     "Ben Macdui"
+    ],
+    "why": "Located in the Scottish Highlands near Fort William, Ben Nevis is Britain's highest summit."
+   },
+   {
+    "q": "Which is the largest moon of Jupiter and the biggest moon in our solar system?",
+    "a": [
+     "Ganymede",
+     "Callisto",
+     "Europa",
+     "Io"
+    ],
+    "why": "Ganymede is even larger than the planet Mercury and is the only moon known to have a magnetic field."
+   },
+   {
+    "q": "What name is given to a sentence that contains every single letter of the alphabet?",
+    "a": [
+     "Pangram",
+     "Anagram",
+     "Palindrome",
+     "Tautology"
+    ],
+    "why": "The most famous example is 'The quick brown fox jumps over the lazy dog', which uses all 26 letters."
+   }
+  ],
+  "pop": [
+   {
+    "q": "In the 1990s teen drama series Sweet Valley High, what were the first names of the identical twin sisters?",
+    "a": [
+     "Elizabeth and Jessica",
+     "Tia and Tamera",
+     "Brittany and Cynthia",
+     "Mary-Kate and Ashley"
+    ],
+    "why": "Brittany and Cynthia Daniel played twin sisters Elizabeth and Jessica Wakefield in the hit 90s series."
+   },
+   {
+    "q": "In Disney's 1998 animated film Mulan, what type of creature is Mushu, voiced by Eddie Murphy?",
+    "a": [
+     "Dragon",
+     "Cricket",
+     "Lizard",
+     "Monkey"
+    ],
+    "why": "Eddie Murphy voiced Mushu, the tiny red dragon tasked with restoring Mulan's family honour."
+   },
+   {
+    "q": "Who was the very first winner of the UK version of The X Factor in 2004?",
+    "a": [
+     "Steve Brookstein",
+     "Shayne Ward",
+     "Leon Jackson",
+     "Andy Abraham"
+    ],
+    "why": "Steve Brookstein won the debut series of The X Factor in 2004, mentored by Simon Cowell."
+   },
+   {
+    "q": "In the 2000 comedy film Miss Congeniality, which state does undercover FBI agent Gracie Hart represent?",
+    "a": [
+     "New Jersey",
+     "Texas",
+     "Rhode Island",
+     "California"
+    ],
+    "why": "Sandra Bullock plays FBI agent Gracie Hart, who goes undercover as Miss New Jersey in the beauty pageant."
+   },
+   {
+    "q": "In the classic 1990s CBBC series The Demon Headmaster, what colour were the headmaster's hypnotic eyes?",
+    "a": [
+     "Green",
+     "Red",
+     "Blue",
+     "Purple"
+    ],
+    "why": "Terrence Hardiman played the Headmaster, whose glowing green eyes hypnotised the school pupils."
+   }
+  ],
+  "music": [
+   {
+    "q": "Which Spice Girls single was the UK Christmas Number 1 in December 1997?",
+    "a": [
+     "Too Much",
+     "Goodbye",
+     "Stop",
+     "Viva Forever"
+    ],
+    "why": "Spice Girls achieved three consecutive UK Christmas Number 1s with 2 Become 1, Too Much, and Goodbye."
+   },
+   {
+    "q": "Which member of Backstreet Boys was the youngest in the group, having joined when he was just 13?",
+    "a": [
+     "Nick Carter",
+     "AJ McLean",
+     "Brian Littrell",
+     "Howie Dorough"
+    ],
+    "why": "Nick Carter was born in 1980 and was only 13 years old when Backstreet Boys formed in 1993."
+   },
+   {
+    "q": "Which hit single gave UK girl group Eternal their only UK Number 1 in 1997?",
+    "a": [
+     "I Wanna Be the Only One",
+     "Just a Step from Heaven",
+     "Stay",
+     "Angel of Mine"
+    ],
+    "why": "Featuring BeBe Winans, 'I Wanna Be the Only One' was Eternal's only single to top the UK Singles Chart."
+   },
+   {
+    "q": "Which American pop trio of brothers spent three weeks at UK Number 1 in 1997 with the hit 'MMMBop'?",
+    "a": [
+     "Hanson",
+     "The Moffatts",
+     "3T",
+     "98 Degrees"
+    ],
+    "why": "Brothers Isaac, Taylor, and Zac Hanson were aged between 11 and 16 when 'MMMBop' topped the UK chart in 1997."
+   },
+   {
+    "q": "Which 1997 Boyzone single was featured on the soundtrack to Rowan Atkinson's comedy film 'Bean'?",
+    "a": [
+     "Picture of You",
+     "Love Me for a Reason",
+     "Father and Son",
+     "Key to My Life"
+    ],
+    "why": "'Picture of You' reached Number 2 in the UK in 1997 and featured Rowan Atkinson as Mr Bean in its music video."
+   }
+  ],
+  "mix": [
+   {
+    "q": "Which 2000 album by *NSYNC featured the hit single 'Bye Bye Bye'?",
+    "a": [
+     "No Strings Attached",
+     "Celebrity",
+     "Home for Christmas",
+     "Millennium"
+    ],
+    "why": "No Strings Attached sold over two million copies in its first week alone in the US."
+   },
+   {
+    "q": "What is the capital city of Italy?",
+    "a": [
+     "Rome",
+     "Milan",
+     "Naples",
+     "Florence"
+    ],
+    "why": "Rome is known as the Eternal City and has been a major settlement for over 2,500 years."
+   },
+   {
+    "q": "Which 1999 teen drama film starred Sarah Michelle Gellar and Ryan Phillippe as wealthy stepsiblings?",
+    "a": [
+     "Cruel Intentions",
+     "Wild Things",
+     "Urban Legend",
+     "The Faculty"
+    ],
+    "why": "Cruel Intentions was a modern teen retelling of the classic 1782 novel Les Liaisons Dangereuses."
+   },
+   {
+    "q": "Which planet in our solar system is closest to the Sun?",
+    "a": [
+     "Mercury",
+     "Venus",
+     "Mars",
+     "Jupiter"
+    ],
+    "why": "Mercury orbits closest to the Sun, taking just 88 days to complete a full orbit."
+   },
+   {
+    "q": "Which debut single gave British girl group Sugababes a UK top 10 hit in 2000?",
+    "a": [
+     "Overload",
+     "Freak like Me",
+     "Round Round",
+     "Hole in the Head"
+    ],
+    "why": "Overload was the lead single from Sugababes' debut album, One Touch."
+   },
+   {
+    "q": "In which year did the Titanic sink after striking an iceberg in the North Atlantic?",
+    "a": [
+     "1912",
+     "1905",
+     "1918",
+     "1923"
+    ],
+    "why": "The Titanic struck an iceberg late on 14 April 1912 and sank early the next morning."
+   },
+   {
+    "q": "In the 1990s TV series 'Sabrina the Teenage Witch', what was the name of Sabrina's talking black cat?",
+    "a": [
+     "Salem",
+     "Felix",
+     "Binx",
+     "Sylvester"
+    ],
+    "why": "Salem Saberhagen was a former witch sentenced to live 100 years as a cat."
+   },
+   {
+    "q": "What type of alcohol is traditionally mixed with ginger beer and lime juice to make a Moscow Mule?",
+    "a": [
+     "Vodka",
+     "Gin",
+     "Rum",
+     "Tequila"
+    ],
+    "why": "A Moscow Mule is traditionally served in a cold copper mug with vodka and ginger beer."
+   },
+   {
+    "q": "Which 2002 single gave pop group Liberty X a UK number one hit?",
+    "a": [
+     "Just a Little",
+     "Thinking It Over",
+     "Got to Have Your Love",
+     "Song 4 Lovers"
+    ],
+    "why": "Just a Little won the BRIT Award for Best British Single in 2003."
+   },
+   {
+    "q": "What is the official currency used in Japan?",
+    "a": [
+     "Yen",
+     "Won",
+     "Yuan",
+     "Baht"
+    ],
+    "why": "The Japanese yen is one of the most traded currencies in the world."
+   }
+  ]
+ }
+}
