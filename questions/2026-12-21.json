@@ -1,0 +1,263 @@
+{
+ "date": "2026-12-21",
+ "quizzes": {
+  "general": [
+   {
+    "q": "In which city is the famous tennis stadium Roland-Garros located?",
+    "a": [
+     "Paris",
+     "Lyon",
+     "Nice",
+     "Marseille"
+    ],
+    "why": "It has hosted the French Open since 1928 and is named after a French aviator."
+   },
+   {
+    "q": "What is the largest species of big cat in the world?",
+    "a": [
+     "Tiger",
+     "Lion",
+     "Jaguar",
+     "Leopard"
+    ],
+    "why": "Siberian tigers are the biggest, with males weighing up to 300kg."
+   },
+   {
+    "q": "Which British King abdicated the throne in December 1936, after a reign of less than one year?",
+    "a": [
+     "Edward VIII",
+     "George V",
+     "George VI",
+     "Edward VII"
+    ],
+    "why": "His abdication led to his brother, George VI, becoming King."
+   },
+   {
+    "q": "Which nut is used as the primary ingredient to make the sweet paste marzipan?",
+    "a": [
+     "Almonds",
+     "Pistachios",
+     "Hazelnuts",
+     "Cashews"
+    ],
+    "why": "Marzipan is a confection consisting primarily of sugar, honey, and almond meal."
+   },
+   {
+    "q": "How many pairs of ribs are there in the typical human body?",
+    "a": [
+     "12",
+     "10",
+     "14",
+     "8"
+    ],
+    "why": "Most humans have 24 ribs, which are arranged in 12 pairs."
+   }
+  ],
+  "pop": [
+   {
+    "q": "Which singer-songwriter had the best-selling album of the 2010s in the UK with the record '21'?",
+    "a": [
+     "Adele",
+     "Ed Sheeran",
+     "Sam Smith",
+     "Emeli Sandé"
+    ],
+    "why": "Adele's '21' spent 23 weeks at number one and sold over 5 million copies in the UK alone."
+   },
+   {
+    "q": "Who presented the very first series of the BBC's Saturday-morning show Live & Kicking in 1993?",
+    "a": [
+     "Andi Peters and Emma Forbes",
+     "Zoe Ball and Jamie Theakston",
+     "Sarah Cawood and Ortis Deley",
+     "Katy Hill and Ortis Deley"
+    ],
+    "why": "Andi and Emma hosted for three years before the iconic Zoe Ball and Jamie Theakston era began."
+   },
+   {
+    "q": "Which 1990s teen magazine was famous for its 'Blush' section, featuring embarrassing reader stories?",
+    "a": [
+     "Sugar",
+     "Bliss",
+     "Mizz",
+     "J-17"
+    ],
+    "why": "Sugar was a staple of 90s girlhood, known for its bold covers and the iconic 'Blush' confessions."
+   },
+   {
+    "q": "In Disney's 1997 film Hercules, what are the names of Hades' two bumbling, shape-shifting henchmen?",
+    "a": [
+     "Pain and Panic",
+     "Lock and Shock",
+     "Flotsam and Jetsam",
+     "Jasper and Horace"
+    ],
+    "why": "Pain and Panic are the comical minions who constantly fail to stop Hercules from becoming a hero."
+   },
+   {
+    "q": "In the 1999 teen film 10 Things I Hate About You, what musical instrument does Kat Stratford play?",
+    "a": [
+     "Bass guitar",
+     "Drums",
+     "Saxophone",
+     "Cello"
+    ],
+    "why": "Kat is a fan of 'riot grrrl' music and is seen playing her bass guitar in several scenes."
+   }
+  ],
+  "music": [
+   {
+    "q": "Which Boyzone member was often known as the 'bad boy' of the group and was the only one to sport a beard in their early days?",
+    "a": [
+     "Shane Lynch",
+     "Keith Duffy",
+     "Ronan Keating",
+     "Stephen Gately"
+    ],
+    "why": "Shane was famous for his piercings, tattoos, and his slightly edgier look compared to the other four lads."
+   },
+   {
+    "q": "In the 'Wannabe' music video, which Spice Girl is seen performing a backflip on a table at the Midland Grand Hotel?",
+    "a": [
+     "Sporty Spice",
+     "Scary Spice",
+     "Baby Spice",
+     "Ginger Spice"
+    ],
+    "why": "Mel C showed off her gymnastic skills in several of the group's early videos and live performances."
+   },
+   {
+    "q": "In the 1997 music video for 'As Long As You Love Me', which iconic props do the Backstreet Boys use in their dance routine?",
+    "a": [
+     "Folding chairs",
+     "Walking sticks",
+     "Umbrellas",
+     "White roses"
+    ],
+    "why": "The 'chair dance' is one of the most famous boyband routines of the 90s, often parodied by fans."
+   },
+   {
+    "q": "Who was a founding member of the Sugababes, appearing on their debut album 'One Touch' alongside Keisha and Siobhan?",
+    "a": [
+     "Mutya Buena",
+     "Heidi Range",
+     "Amelle Berrabah",
+     "Jade Ewen"
+    ],
+    "why": "Mutya was part of the original 1998 lineup before leaving the group in 2005."
+   },
+   {
+    "q": "Which One Direction member had previously reached the 'judges' houses' stage of The X Factor as a solo artist in 2008?",
+    "a": [
+     "Liam Payne",
+     "Harry Styles",
+     "Niall Horan",
+     "Zayn Malik"
+    ],
+    "why": "Liam was just 14 when he first auditioned, but Simon Cowell told him to come back in two years."
+   }
+  ],
+  "mix": [
+   {
+    "q": "Which original member of Atomic Kitten left the group in 2001 and was replaced by Jenny Frost?",
+    "a": [
+     "Kerry Katona",
+     "Liz McClarnon",
+     "Natasha Hamilton",
+     "Heidi Range"
+    ],
+    "why": "Kerry left shortly before the release of the group's massive chart-topping hit 'Whole Again'."
+   },
+   {
+    "q": "Which city is the official capital of Spain?",
+    "a": [
+     "Madrid",
+     "Barcelona",
+     "Seville",
+     "Valencia"
+    ],
+    "why": "Madrid is the largest city in Spain and has been the capital since the 16th century."
+   },
+   {
+    "q": "Which member of the British boyband 5ive was known for his rapping and often wore a headband?",
+    "a": [
+     "J Brown",
+     "Abs Breen",
+     "Ritchie Neville",
+     "Scott Robinson"
+    ],
+    "why": "J Brown was the group's lead rapper before they originally disbanded in 2001."
+   },
+   {
+    "q": "Which planet in our solar system is often referred to as the 'Red Planet'?",
+    "a": [
+     "Mars",
+     "Venus",
+     "Jupiter",
+     "Saturn"
+    ],
+    "why": "Iron oxide on the planet's surface gives it a distinct reddish appearance."
+   },
+   {
+    "q": "What was the title of S Club 7's first TV series, set in Florida and aired on CBBC in 1999?",
+    "a": [
+     "Miami 7",
+     "L.A. 7",
+     "Hollywood 7",
+     "Viva S Club"
+    ],
+    "why": "Miami 7 followed the group as they moved to the US to search for fame and fortune."
+   },
+   {
+    "q": "Who was the British Prime Minister that was defeated in the 1997 General Election?",
+    "a": [
+     "John Major",
+     "Margaret Thatcher",
+     "James Callaghan",
+     "Edward Heath"
+    ],
+    "why": "Tony Blair's 'New Labour' defeated John Major's Conservatives in a landmark landslide victory."
+   },
+   {
+    "q": "Which All Saints single famously featured a spoken-word intro and topped the UK charts in 1997?",
+    "a": [
+     "Never Ever",
+     "Pure Shores",
+     "Black Coffee",
+     "Under the Bridge"
+    ],
+    "why": "Never Ever won two Brit Awards and remains one of the best-selling girl group singles of all time."
+   },
+   {
+    "q": "Which part of the human eye is responsible for controlling the amount of light that enters?",
+    "a": [
+     "Iris",
+     "Pupil",
+     "Retina",
+     "Cornea"
+    ],
+    "why": "The iris is the coloured part of the eye that adjusts the size of the pupil based on light levels."
+   },
+   {
+    "q": "In the US sitcom 'Sabrina the Teenage Witch', what are the first names of Sabrina's two aunts?",
+    "a": [
+     "Hilda and Zelda",
+     "Helga and Zola",
+     "Hazel and Zelda",
+     "Hilda and Zara"
+    ],
+    "why": "Hilda and Zelda Spellman were Sabrina's magical guardians throughout the series."
+   },
+   {
+    "q": "Which of these is the highest mountain in the British Isles, located in Scotland?",
+    "a": [
+     "Ben Nevis",
+     "Snowdon",
+     "Scafell Pike",
+     "Slieve Donard"
+    ],
+    "why": "Standing at 1,345 metres, Ben Nevis is the highest point in the United Kingdom."
+   }
+  ]
+ }
+}

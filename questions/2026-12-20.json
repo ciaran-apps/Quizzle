@@ -1,0 +1,263 @@
+{
+ "date": "2026-12-20",
+ "quizzes": {
+  "general": [
+   {
+    "q": "Which famous English blue cheese can legally only be produced in Derbyshire, Nottinghamshire, and Leicestershire?",
+    "a": [
+     "Stilton",
+     "Red Leicester",
+     "Wensleydale",
+     "Cheshire"
+    ],
+    "why": "Though named after the Cambridgeshire village of Stilton, it has never legally been made there!"
+   },
+   {
+    "q": "Which two-letter chemical symbol represents gold on the periodic table of elements?",
+    "a": [
+     "Au",
+     "Ag",
+     "Pt",
+     "Gd"
+    ],
+    "why": "It comes from 'aurum', the Latin word for gold, which translates to 'shining dawn'."
+   },
+   {
+    "q": "Located inside the middle ear, what is the smallest bone in the human body?",
+    "a": [
+     "Stapes",
+     "Incus",
+     "Malleus",
+     "Hyoid"
+    ],
+    "why": "Also known as the stirrup, this tiny bone measures just three millimetres in length."
+   },
+   {
+    "q": "Which bi-metallic coin was first introduced into general UK circulation in June 1998?",
+    "a": [
+     "Two-pound coin",
+     "One-pound coin",
+     "Fifty-pence coin",
+     "Five-pound coin"
+    ],
+    "why": "Featuring the 'History of Technological Achievements' design, it was the UK's first bi-metallic coin."
+   },
+   {
+    "q": "What term describes accidentally swapping the initial sounds of two words, such as 'belly jeans' for 'jelly beans'?",
+    "a": [
+     "Spoonerism",
+     "Malapropism",
+     "Mondegreen",
+     "Oxymoron"
+    ],
+    "why": "Named after Oxford don William Spooner, who was notorious for his comical slip-ups."
+   }
+  ],
+  "pop": [
+   {
+    "q": "Which boyband scored UK Number One hits in 2000 with 'Take On Me' and 'Same Old Brand New You'?",
+    "a": [
+     "A1",
+     "Damage",
+     "Point Break",
+     "Northern Line"
+    ],
+    "why": "A1 topped the UK singles chart twice in 2000 and won the Brit Award for British Breakthrough Act in 2001."
+   },
+   {
+    "q": "Which children's art show featured Neil Buchanan alongside a talking puppet character known as The Head?",
+    "a": [
+     "Art Attack",
+     "SMart",
+     "Hartbeat",
+     "Finger Tips"
+    ],
+    "why": "The Head routinely provided comic relief by making disastrous attempts at recreating Neil's artwork."
+   },
+   {
+    "q": "In the 2003 rom-com How to Lose a Guy in 10 Days, which magazine does Andie Anderson write for?",
+    "a": [
+     "Composure",
+     "Poise",
+     "Sparkle",
+     "Glance"
+    ],
+    "why": "Kate Hudson played Andie, a 'How To' columnist tasked with driving a man away within ten days."
+   },
+   {
+    "q": "Which act made history in 2011 by becoming the first group to win the UK version of The X Factor?",
+    "a": [
+     "Little Mix",
+     "One Direction",
+     "JLS",
+     "Union J"
+    ],
+    "why": "Mentored by Tulisa Contostavlos, Little Mix won series eight before achieving global chart success."
+   },
+   {
+    "q": "In the sitcom Friends, which of Rachel's spoiled sisters is played by Reese Witherspoon?",
+    "a": [
+     "Jill",
+     "Amy",
+     "Chloe",
+     "Leslie"
+    ],
+    "why": "Reese Witherspoon played Rachel's younger sister Jill in two memorable episodes of season six."
+   }
+  ],
+  "music": [
+   {
+    "q": "Which Scottish singer provided guest vocals on Take That's 1993 UK Number 1 hit 'Relight My Fire'?",
+    "a": [
+     "Lulu",
+     "Sharleen Spiteri",
+     "Kiki Dee",
+     "Cerys Matthews"
+    ],
+    "why": "Lulu joined Take That on their hit cover of Dan Hartman's disco classic, earning her first UK Number 1 single."
+   },
+   {
+    "q": "Which single gave the Spice Girls their third consecutive UK Christmas Number 1 in December 1998?",
+    "a": [
+     "Goodbye",
+     "Viva Forever",
+     "Stop",
+     "Mama"
+    ],
+    "why": "'Goodbye' equalled The Beatles' longstanding record of achieving three consecutive UK Christmas Number 1s."
+   },
+   {
+    "q": "What was the title of boyband Five's 1997 debut single, which was chosen as the theme for NBA basketball?",
+    "a": [
+     "Slam Dunk (Da Funk)",
+     "When the Lights Go Out",
+     "Got the Feelin'",
+     "Everybody Get Up"
+    ],
+    "why": "The energetic track reached Number 10 in the UK singles chart in late 1997, launching the boyband's career."
+   },
+   {
+    "q": "Alongside Justin Timberlake, JC Chasez, Joey Fatone, and Lance Bass, who completed the lineup of *NSYNC?",
+    "a": [
+     "Chris Kirkpatrick",
+     "Kevin Richardson",
+     "Nick Lachey",
+     "Howie Dorough"
+    ],
+    "why": "Chris Kirkpatrick helped form *NSYNC in 1995 after narrowly missing out on joining the Backstreet Boys."
+   },
+   {
+    "q": "Which Spice Girl scored a UK Number 1 single in 2000 with the dance track 'I Turn to You'?",
+    "a": [
+     "Melanie C",
+     "Emma Bunton",
+     "Geri Halliwell",
+     "Mel B"
+    ],
+    "why": "Melanie C topped the UK singles chart in August 2000 with the Hex Hector dance remix of 'I Turn to You'."
+   }
+  ],
+  "mix": [
+   {
+    "q": "Which Irish boyband scored their first UK number one single in April 1999 with 'Swear It Again'?",
+    "a": [
+     "Westlife",
+     "Boyzone",
+     "OTT",
+     "Code Red"
+    ],
+    "why": "Swear It Again was the first of a record fourteen UK number one singles for Westlife."
+   },
+   {
+    "q": "In the 2004 teen comedy 'Mean Girls', which colour do the Plastics strictly wear on Wednesdays?",
+    "a": [
+     "Pink",
+     "Purple",
+     "Yellow",
+     "Red"
+    ],
+    "why": "The Plastics' strict dress code famously mandated wearing pink on Wednesdays."
+   },
+   {
+    "q": "What is the primary chemical gas that makes up roughly 78 percent of Earth's atmosphere?",
+    "a": [
+     "Nitrogen",
+     "Oxygen",
+     "Argon",
+     "Carbon dioxide"
+    ],
+    "why": "Nitrogen makes up around 78% of the Earth's atmosphere, with oxygen around 21%."
+   },
+   {
+    "q": "Which member of Boyzone topped the UK singles chart in 1999 with 'When You Say Nothing at All'?",
+    "a": [
+     "Ronan Keating",
+     "Stephen Gately",
+     "Keith Duffy",
+     "Mikey Graham"
+    ],
+    "why": "Ronan Keating recorded the ballad for the 1999 romantic comedy Notting Hill."
+   },
+   {
+    "q": "In Roald Dahl's novel 'Matilda', what is the surname of the tyrannical headmistress?",
+    "a": [
+     "Trunchbull",
+     "Wormwood",
+     "Honey",
+     "Phelps"
+    ],
+    "why": "Miss Agatha Trunchbull terrorises the pupils of Crunchem Hall Primary School."
+   },
+   {
+    "q": "Which reality talent show formed the hit girl group Girls Aloud in late 2002?",
+    "a": [
+     "Popstars: The Rivals",
+     "Pop Idol",
+     "Fame Academy",
+     "The X Factor"
+    ],
+    "why": "Girls Aloud won the battle for the 2002 Christmas number one against boyband One True Voice."
+   },
+   {
+    "q": "Which European river flows through four national capitals: Vienna, Bratislava, Budapest, and Belgrade?",
+    "a": [
+     "Danube",
+     "Rhine",
+     "Elbe",
+     "Seine"
+    ],
+    "why": "The Danube is Europe's second-longest river and passes through ten countries in total."
+   },
+   {
+    "q": "In the 1990s US teen drama 'Dawson's Creek', what is the name of the fictional town where the show is set?",
+    "a": [
+     "Capeside",
+     "Tree Hill",
+     "Sunnydale",
+     "Stars Hollow"
+    ],
+    "why": "Dawson, Joey, Pacey, and Jen grew up together in the seaside town of Capeside, Massachusetts."
+   },
+   {
+    "q": "What type of light pastry is traditionally used to make profiteroles and eclairs?",
+    "a": [
+     "Choux pastry",
+     "Puff pastry",
+     "Shortcrust pastry",
+     "Filo pastry"
+    ],
+    "why": "Choux pastry uses high moisture to create steam that puffs the pastry hollow."
+   },
+   {
+    "q": "Which Danish-Norwegian eurodance group scored a huge UK number one hit in 1997 with 'Barbie Girl'?",
+    "a": [
+     "Aqua",
+     "Vengaboys",
+     "Toy-Box",
+     "Whigfield"
+    ],
+    "why": "Aqua reached number one in several countries with their quirky bubblegum pop track."
+   }
+  ]
+ }
+}
