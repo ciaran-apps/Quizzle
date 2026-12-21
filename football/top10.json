@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-21",
  "clubs": [
   {
    "key": "manutd",
@@ -75,7 +75,7 @@
      "name": "Bruno Fernandes",
      "first": "Bruno Miguel",
      "last": "Borges Fernandes",
-     "value": 76,
+     "value": 78,
      "active": true
     },
     {
@@ -165,7 +165,7 @@
      "name": "Marcus Rashford",
      "first": "Marcus",
      "last": "Rashford",
-     "value": 294,
+     "value": 295,
      "active": true
     }
    ]
@@ -326,7 +326,7 @@
      "name": "Alisson Becker",
      "first": "Alisson Ramsés",
      "last": "Becker",
-     "value": 270,
+     "value": 271,
      "active": true
     },
     {
@@ -695,7 +695,7 @@
      "name": "Erling Haaland",
      "first": "Erling",
      "last": "Haaland",
-     "value": 125,
+     "value": 127,
      "active": true
     },
     {
@@ -841,7 +841,7 @@
      "name": "Phil Foden",
      "first": "Phil",
      "last": "Foden",
-     "value": 236,
+     "value": 237,
      "active": true
     }
    ]
